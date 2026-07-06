@@ -9,7 +9,12 @@ Reason:
 
 Text-level checks run instead:
 
-1. Focused U4 / U3 coordinate check
+1. VBUS test point and rail-label scan
+   Command:
+   `rg -n "TP_VBUS|\"VBUS\"" circuit_test\tapmicro.kicad_sch docs\hardware`
+   Result: PASS. `TP_VBUS` is present in the schematic with value `VBUS`, an instance reference, and a `VBUS` net label; the review notes also cover USB input rail test access.
+
+2. Focused U4 / U3 coordinate check
    Intended command from review:
    `rg -n "no_connect \(at 79\.3 98\.54\)|BQ_COUT\" \(at 104\.7 98\.54|BQ_DOUT\" \(at 104\.7 96|BQ_VMINUS\" \(at 79\.3 93\.46|VDD_3V0\" \(at 240\.7 52\.54|LDO_PG\" \(at 240\.7 47\.46" circuit_test\tapmicro.kicad_sch`
    Note: this shell split the exact long quoted regex at embedded spaces/quotes. Equivalent `rg` coordinate patterns were run instead.
@@ -24,32 +29,32 @@ Text-level checks run instead:
    - `VDD_3V0` at `(240.7, 52.54)` for U3 OUT.
    - `LDO_PG` at `(240.7, 47.46)` for U3 PG.
 
-2. Focused stale-coordinate scan
+3. Focused stale-coordinate scan
    Intended command from review:
    `rg -n "no_connect \(at 79\.3 93\.46\)|BQ_COUT\" \(at 104\.7 93\.46|BQ_VMINUS\" \(at 79\.3 98\.54|VDD_3V0\" \(at 240\.7 47\.46|LDO_PG\" \(at 240\.7 52\.54" circuit_test\tapmicro.kicad_sch`
    Equivalent command:
    `rg -n "no_connect.*79\.3 93\.46|BQ_COUT.*104\.7 93\.46|BQ_VMINUS.*79\.3 98\.54|VDD_3V0.*240\.7 47\.46|LDO_PG.*240\.7 52\.54" circuit_test\tapmicro.kicad_sch`
    Result: PASS. No matches were printed.
 
-3. Broad VBUS/GPIO and battery-divider scan
+4. Broad VBUS/GPIO and battery-divider scan
    Command:
    `rg -n "VBUS.*GPIO|GPIO.*VBUS|ADC.*BAT|BAT.*ADC" circuit_test\tapmicro.kicad_sch docs\hardware`
    Result: REVIEW. The scan printed only `docs\hardware\tapmicro-review.md:48:- [ ] VBUS does not feed an ESP32 GPIO.` This is the exact required checklist bullet, not a schematic connection or implementation of a VBUS GPIO path. No `ADC.*BAT` or `BAT.*ADC` matches were printed.
 
-4. KiCad S-expression parenthesis balance
+5. KiCad S-expression parenthesis balance
    Command:
    `Get-Content -Raw circuit_test\tapmicro.kicad_sch` with open/close parenthesis count
-   Result: PASS. `open=2735`, `close=2735`.
+   Result: PASS. `open=2767`, `close=2767`.
 
-5. Schematic UUID uniqueness
+6. Schematic UUID uniqueness
    Command:
    `rg -o "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}" circuit_test\tapmicro.kicad_sch`
    Result: PASS. `duplicate_uuids=0`.
 
-6. Git whitespace check
+7. Git whitespace check
    Command:
-   `git diff --check`
-   Result: PASS. Git reported only CRLF conversion warnings for modified text files and no whitespace errors.
+   `git diff --check 73cfeaa..HEAD`
+   Result: PASS. No whitespace errors were printed.
 
 Known limitations and review notes:
 - This report is not a substitute for KiCad ERC. Run KiCad-native ERC before PCB release when KiCad is available.

@@ -60,6 +60,7 @@
 - `U4` and `Q1` are drawn as a low-side lithium protector. `GND_BAT` is raw cell negative; board `GND` is the protected return.
 - Q1 uses the local generic common-drain dual-NMOS mapping `S1 = GND_BAT`, `G1 = BQ_DOUT`, `S2 = GND`, `G2 = BQ_COUT`, and `D1/D2 = BAT_FET_DRAIN`.
 - `R_BAT_PROT` is a 0R/net-tie positive rail link between `BAT_RAW` and `BAT_PROT` so PMIC BAT uses the protected-side net name while the protector opens the return path.
-- Board silkscreen states one battery source is installed or connected at a time.
+- `TP_VBUS` provides USB input rail test access.
+- Final PCB silkscreen should state one battery source is installed or connected at a time.
 - BQ25155 startup charge current must be validated against the exact BQ25155 default/NVM settings and the selected LIR cell data before PCB release.
 - KiCad-native ERC was not run in this environment; see `circuit_test/tapmicro-erc.rpt` for fallback text checks.
