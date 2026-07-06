@@ -1,0 +1,65 @@
+TapMicro Task 7 PCB Setup / Fallback DRC Report
+Generated for commit preparation on branch test_circuit.
+
+KiCad-native DRC status
+-----------------------
+
+KiCad-native DRC was not run in this environment because neither kicad-cli nor
+kicad is available in PATH. This report is a text-level setup check only and
+does not replace KiCad PCB Editor DRC.
+
+Update PCB from Schematic status
+--------------------------------
+
+Update PCB from Schematic was not run in this environment. Footprint import,
+ratsnest generation, component placement, keepouts, zones, and routing remain
+pending KiCad-native review.
+
+4 layer check
+-------------
+
+PASS - circuit_test/tapmicro.kicad_pcb declares four copper layers:
+
+- F.Cu: signal
+- In1.Cu: power, intended continuous GND plane
+- In2.Cu: power, intended power distribution
+- B.Cu: signal
+
+Standard mask, paste, silkscreen, fab/courtyard, user, and Edge.Cuts layers are
+also present in the board layer table.
+
+Edge.Cuts closure / dimension check
+-----------------------------------
+
+PASS - circuit_test/tapmicro.kicad_pcb contains four Edge.Cuts gr_line
+segments forming a closed 50 mm x 35 mm rectangle:
+
+- (0, 0) to (50, 0)
+- (50, 0) to (50, 35)
+- (50, 35) to (0, 35)
+- (0, 35) to (0, 0)
+
+Net class assignment check
+--------------------------
+
+PASS - circuit_test/tapmicro.kicad_pro net_settings.classes contains:
+
+- Default: track_width 0.20 mm, clearance 0.20 mm
+- USB_FS: track_width 0.20 mm, clearance 0.20 mm
+- Power: track_width 0.35 mm, clearance 0.20 mm
+- GND: track_width 0.35 mm, clearance 0.20 mm, intended for GND plane/zone use
+
+PASS - netclass_assignments and matching exact netclass_patterns include:
+
+- USB_FS: USB_D-, USB_D+
+- Power: VBUS, BAT_RAW, BAT_PROT, SYS, LDO_IN, VDD_3V0, ESP32_VDD
+- GND: GND
+
+Expected open items
+-------------------
+
+- KiCad-native DRC must be run after the PCB is updated from the schematic.
+- Unrouted nets and missing footprint placement are expected until the native
+  schematic-to-PCB import/ratsnest step is performed.
+- USB-C edge placement and ESP32 antenna edge/keepout placement are Task 8
+  layout checks, not completed by this setup-only board file.

@@ -115,3 +115,14 @@ KiCad-native ERC has not been run in this environment, so no native ERC warnings
 - [ ] `circuit_test/tapmicro-bom.csv` was generated from placed schematic symbols.
 - [ ] DNP entries are marked in the BOM.
 - [ ] KiCad-native ERC and KiCad BOM export are rerun and compared before PCB release.
+
+## PCB Setup Checks
+
+- [ ] PCB has 4 copper layers.
+- [ ] Board outline is about 50 x 35 mm.
+- [ ] USB-C is at a board edge.
+- [ ] ESP32 antenna can face a board edge with keepout preserved.
+- [ ] USB_D- and USB_D+ are in USB_FS net class.
+- [ ] VBUS, BAT_RAW, BAT_PROT, SYS, LDO_IN, VDD_3V0, and ESP32_VDD are in Power net class.
+
+Note: KiCad-native DRC and Update PCB from Schematic were not run in this environment. Footprint import, ratsnest generation, USB-C edge placement, and ESP32 antenna keepout placement remain pending KiCad-native review.
