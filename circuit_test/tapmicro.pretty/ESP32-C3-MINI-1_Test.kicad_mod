@@ -1,4 +1,4 @@
-(footprint "ESP32-C3-MINI-1"
+(footprint "ESP32-C3-MINI-1_Test"
   (version 20260206)
   (generator "pcbnew")
   (generator_version "10.0")
@@ -9,7 +9,7 @@
   (fp_text reference "REF**" (at 0 -9.2 0) (layer "F.SilkS")
     (effects (font (size 0.9 0.9) (thickness 0.12)))
   )
-  (fp_text value "ESP32-C3-MINI-1" (at 0 9.2 0) (layer "F.Fab")
+  (fp_text value "ESP32-C3-MINI-1_Test" (at 0 9.2 0) (layer "F.Fab")
     (effects (font (size 0.9 0.9) (thickness 0.12)))
   )
   (fp_line (start -6.6 -8.3) (end 6.6 -8.3) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
