@@ -28,8 +28,12 @@
     "equivalence_files": []
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "tapmicro"
+    ],
+    "pinned_symbol_libs": [
+      "tapmicro"
+    ]
   },
   "meta": {
     "filename": "tapmicro.kicad_pro",
