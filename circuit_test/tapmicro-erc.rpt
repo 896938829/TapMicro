@@ -1,62 +1,47 @@
 TapMicro schematic ERC fallback report
+Task: Task 6 - schematic annotation, ERC cleanup, and BOM export
 Date: 2026-07-06
 
 KiCad-native ERC was not run in this environment.
 
 Reason:
-- `kicad-cli` was not available on PATH.
-- `kicad` was not available on PATH, so the GUI ERC flow could not be launched from this shell.
+- kicad-cli on PATH: not found.
+- kicad GUI on PATH: not found.
+- The Task 6 checks below are text-level fallback checks and do not replace KiCad ERC.
 
-Text-level Task 5 checks run instead:
+Text-level Task 6 checks run instead:
 
-1. Button endpoint and active-low net scan
-   Command:
-   `rg -n "PLAY_PAUSE|PREV|NEXT|VOL_UP|VOL_DOWN|PAIR_WAKE" circuit_test\tapmicro.kicad_sch docs\hardware`
+1. S-expression structure
+   Result: PASS. open=5141, close=5141.
+
+2. UUID uniqueness
+   Result: PASS. uuid_count=620, duplicate_uuids=0.
+
+3. Annotation and placed-symbol properties
+   Result: PASS. placed_symbols=90, duplicate_references=0, missing_reference_value_or_instances=0.
+   All placed symbols have stable Reference, Value, and instances entries.
+
+4. Footprint coverage for in-BOM/on-board symbols
+   Result: PASS. checked_symbols=90, missing_footprints=0.
+   Test-point symbols checked: 20; all carry explicit footprints.
+
+5. Label and no-connect structure presence
+   Result: PASS. labels=242, no_connects=20.
+
+6. BOM export
+   Result: PASS. Source=circuit_test/tapmicro.kicad_sch, output=circuit_test/tapmicro-bom.csv, grouped_rows=61, design_refs=90.
+   DNP design refs included with DNP=Yes: C_VDD_BULK22, C_VDD_BULK47.
+
+7. Critical Task 1-5 schematic scan
+   Result: PASS. Missing required terms=0.
+   Confirmed libraries, PMIC/LDO/protector/MCU/USB/battery symbols, current links, USB data nets, I2C nets, button nets, and GPIO9_BOOT are present.
+
+8. Stale or forbidden implementation scan
    Result: PASS.
-   Verified ESP32 endpoint labels and switch-side nets:
-   - `PLAY_PAUSE_GPIO` at GPIO0 endpoint `(72.22, 167.54)`, then `R_PLAY_PAUSE = 330R`, `SW1`, and `PLAY_PAUSE` to GND.
-   - `PREV_GPIO` at GPIO1 endpoint `(72.22, 165)`, then `R_PREV = 330R`, `SW2`, and `PREV` to GND.
-   - `NEXT_GPIO` at GPIO3 endpoint `(72.22, 180.24)`, then `R_NEXT = 330R`, `SW3`, and `NEXT` to GND.
-   - `VOL_UP_GPIO` at GPIO4 endpoint `(72.22, 154.84)`, then `R_VOL_UP = 330R`, `SW4`, and `VOL_UP` to GND.
-   - `VOL_DOWN_GPIO` at GPIO5 endpoint `(72.22, 152.3)`, then `R_VOL_DOWN = 330R`, `SW5`, and `VOL_DOWN` to GND.
-   - `PAIR_WAKE_GPIO` at GPIO6 endpoint `(72.22, 149.76)`, then `R_PAIR_WAKE = 330R`, `SW6`, and `PAIR_WAKE` to GND.
-
-2. Button series resistor, switch, and ESD scan
-   Command:
-   `rg -n "R_PLAY_PAUSE|R_PREV|R_NEXT|R_VOL_UP|R_VOL_DOWN|R_PAIR_WAKE|SW1|SW2|SW3|SW4|SW5|SW6|D_ESD_PLAY_PAUSE|D_ESD_PREV|D_ESD_NEXT|D_ESD_VOL_UP|D_ESD_VOL_DOWN|D_ESD_PAIR_WAKE|Low-leakage key ESD" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS.
-   Each button has a 330 ohm GPIO series resistor and a `Device:D_TVS` low-leakage / DNP-allowed ESD placeholder on the switch-side key net.
-
-3. ADC ladder and key matrix stale implementation scan
-   Command:
-   `rg -n "ADC|KEY_LADDER|MATRIX|ROW|COL" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS WITH NOTE.
-   Matches are documentation/checklist references only. No ADC key ladder, ROW/COL key matrix net, or matrix implementation was added in `circuit_test\tapmicro.kicad_sch`.
-
-4. GPIO9 media-button stale pattern scan
-   Command:
-   `rg -n "GPIO9.*(PLAY_PAUSE|PREV|NEXT|VOL_UP|VOL_DOWN|PAIR_WAKE)|(PLAY_PAUSE|PREV|NEXT|VOL_UP|VOL_DOWN|PAIR_WAKE).*GPIO9" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS.
-   GPIO9 remains `GPIO9_BOOT`; no media key uses GPIO9.
-
-5. USB / PMIC PG LED scan
-   Command:
-   `rg -n "R_CHG_LED|D_CHG_LED|CHG_LED_A|PMIC_PG_N|VBUS-powered PMIC PG|USB/PMIC PG" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS.
-   `R_CHG_LED = 2.2k` connects from `VBUS` to `CHG_LED_A`; `D_CHG_LED` connects from `CHG_LED_A` to `PMIC_PG_N`, so it is a USB-input/PG visual indicator and does not create forward LED current from the battery during battery-only sleep.
-
-6. KiCad S-expression parenthesis balance
-   Command:
-   `Select-String -Path circuit_test\tapmicro.kicad_sch -Pattern "\(" -AllMatches` and matching close-parenthesis count
-   Result: PASS. `open=5041`, `close=5041`.
-
-7. Schematic UUID uniqueness
-   Command:
-   `rg -o "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}" circuit_test\tapmicro.kicad_sch`
-   Result: PASS. `uuid_count=620`, `duplicate_uuids=0`.
+   No USB-UART bridge, VBUS detect GPIO/divider net, ESP32 ADC battery divider net, key ladder, key matrix, or GPIO9 media-key implementation was found in the schematic.
 
 Known limitations and review notes:
 - This report is not a substitute for KiCad ERC. Run KiCad-native ERC before PCB release when KiCad is available.
-- Button ESD parts are schematic placeholders using `Device:D_TVS`; confirm exact low-leakage ESD package, leakage, capacitance, clamp behavior, and pinout before PCB layout release.
-- Button ESD parts may be DNP during leakage characterization builds.
-- `D_CHG_LED` is only a USB / PMIC PG visual indicator. Full charging state must still be verified through BQ25155 I2C, interrupt, and status behavior.
+- The BOM was exported with a text parser from placed symbols because KiCad BOM export was unavailable.
+- Mechanical connector, holder, switch, and selected ESD vendor drawings remain pending before production layout release.
+- DNP parts are listed in the BOM with DNP=Yes for low-power characterization control.

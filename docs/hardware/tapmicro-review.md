@@ -83,7 +83,7 @@
 
 - Task 5 adds six independent active-low buttons on GPIO0, GPIO1, GPIO3, GPIO4, GPIO5, and GPIO6. GPIO9 remains reserved for BOOT and is not used as a media key.
 - Button pull-ups are expected to be ESP32 internal pull-ups; no external button pull-up network is added.
-- Button ESD parts are low-leakage placeholders and may be DNP for leakage characterization until exact ESD part numbers are selected.
+- Button ESD parts are preliminary low-leakage selections with DNP allowed for leakage characterization until exact ESD part numbers are selected.
 - `D_CHG_LED` is a USB/PMIC PG visual indicator powered from `VBUS` through `R_CHG_LED`; actual charge status remains verified through BQ25155 I2C and interrupt/status behavior.
 
 ## Button and LED Schematic Checks
@@ -99,3 +99,19 @@
 - [ ] No ADC key ladder exists.
 - [ ] No key matrix exists.
 - [ ] Charge LED does not create unwanted battery-only sleep current.
+
+## ERC Warnings Accepted Before Layout
+
+KiCad-native ERC has not been run in this environment, so no native ERC warnings are accepted yet. Keep this table empty until KiCad ERC output is reviewed.
+
+| Ref / net | Warning | Reason accepted |
+| --- | --- | --- |
+
+## BOM and Annotation Checks
+
+- [ ] All placed symbols have stable Reference, Value, and instances entries.
+- [ ] All in-BOM/on-board symbols have explicit footprints.
+- [ ] Test points have references and PCB test-pad footprints.
+- [ ] `circuit_test/tapmicro-bom.csv` was generated from placed schematic symbols.
+- [ ] DNP entries are marked in the BOM.
+- [ ] KiCad-native ERC and KiCad BOM export are rerun and compared before PCB release.
