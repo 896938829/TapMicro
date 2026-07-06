@@ -41,3 +41,24 @@
 | VOL_UP | Active-low volume-up button. |
 | VOL_DOWN | Active-low volume-down button. |
 | PAIR_WAKE | Active-low pair/wake/function button. |
+
+## Power Schematic Checks
+
+- [ ] CC1 and CC2 each have 5.1 kohm Rd to GND.
+- [ ] ESP32 GPIOs are not connected to VBUS.
+- [ ] BAT_RAW passes through BQ29700-class protection before PMIC BAT.
+- [ ] PMIC default charge current is at or below the selected LIR cell limit.
+- [ ] I_SYS opens the load between PMIC SYS and LDO input.
+- [ ] I_ESP32 opens the load between VDD_3V0 and ESP32_VDD.
+- [ ] VDD_3V0 is nominal 3.0 V.
+- [ ] No ESP32 ADC battery divider is present.
+- [ ] Board silkscreen states one battery source is installed or connected at a time.
+
+## Power Implementation Notes
+
+- The Task 3 schematic intentionally omits ESP32, native USB data, buttons, and debug LED circuitry for later tasks.
+- `J1` D+/D-/SBU pins are marked no-connect in this task until native USB data is implemented.
+- `U4` and `Q1` are drawn as a low-side lithium protector. `GND_BAT` is raw cell negative; board `GND` is the protected return.
+- `R_BAT_PROT` is a 0R/net-tie positive rail link between `BAT_RAW` and `BAT_PROT` so PMIC BAT uses the protected-side net name while the protector opens the return path.
+- BQ25155 startup charge current must be validated against the exact BQ25155 default/NVM settings and the selected LIR cell data before PCB release.
+- KiCad-native ERC was not run in this environment; see `circuit_test/tapmicro-erc.rpt` for fallback text checks.

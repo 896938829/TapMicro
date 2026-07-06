@@ -24,3 +24,20 @@ Source spec: `docs/superpowers/specs/2026-07-06-tapmicro-pcb-test-board-design.m
 - `tapmicro:ESP32-C3-MINI-1` has 53 explicit module pins from the Espressif datasheet. Power and ground pins are explicit; no hidden power pins are used.
 - The BQ25155, TPS7A2601, and BQ29700 footprints were checked against the linked TI package drawings for pad count, pitch, body outline, pin-1 marking, and courtyard clearance.
 - The ESP32 module, USB-C receptacle, JST-PH connector, LIR2032 holder, tactile switch, and FS8205A-compatible FET footprints are project-local placeholders where no exact purchasable part drawing is selected yet. Treat them as schematic/placement aids until a vendor package drawing is chosen and verified.
+
+## Power Schematic Configuration
+
+- USB-C power input uses `J1`, `R_CC1 = 5.1k`, `R_CC2 = 5.1k`, `D_VBUS` TVS, and `C_IN = 10uF, 10V` on `VBUS`.
+- Battery inputs use `J2` and `BT1`; install or connect only one battery source at a time. Positives join at `BAT_RAW`.
+- Battery protection uses `U4` BQ29700DSER and `Q1` FS8205A-compatible dual NMOS in a low-side protector topology. `GND_BAT` is the raw cell negative, board `GND` is the protected return, and `R_BAT_PROT = 0R / net-tie` separates `BAT_RAW` from PMIC-side `BAT_PROT` for review and measurement.
+- BQ29700 external parts currently shown: `R_BQ_BAT = 330R`, `C_BQ_BAT = 0.1uF`, and `R_VMINUS = 2.2k`. Confirm exact values against the selected BQ29700 and FET vendor application notes before PCB release.
+- PMIC wiring uses `U2` BQ25155YFPR with `IN = VBUS`, `BAT = BAT_PROT`, `PMID = SYS`, `VIO = VDD_3V0`, `SDA = I2C_SDA`, `SCL = I2C_SCL`, and `~{INT}` exposed as `PMIC_INT_N`.
+- PMIC control defaults shown: `~{CE}` pulled low with `R_CE_PD = 100k`, `~{MR}` and `~{LP}` pulled up to `PMIC_VDD` with 100k, and `~{PG}` / `~{INT}` pulled up to `VDD_3V0` with 100k.
+- PMIC low-power control path: `PMIC_LP_N` is pulled up for normal operation and remains available as a named control/test net; ship-mode and charger state control are expected through the BQ25155 I2C command path.
+- PMIC charge-current policy: target startup charge current is at or below 20 mA. The schematic does not invent a resistor-set charge-current path for BQ25155; validate the exact orderable part default/NVM and register behavior before PCB release.
+- TS policy: `PMIC_TS` is routed to an actual battery-area thermistor footprint `RT_BAT = 10k NTC` with `R_TS_PAR = 10k`, rather than pretending a fixed-safe no-thermistor network is universally valid.
+- I2C pull-ups `R_I2C_SDA` and `R_I2C_SCL` are 47k to `VDD_3V0`, upstream of `R_I_ESP32`, so they are outside ESP32-only current measurement.
+- Whole-system current link: `R_I_SYS = 0R / I_SYS` sits between `SYS` and `LDO_IN`.
+- ESP32 current link: `R_I_ESP32 = 0R / I_ESP32` sits between `VDD_3V0` and `ESP32_VDD`.
+- LDO input/output caps shown: `C_LDO_IN = 1uF`, `C_LDO_OUT = 2.2uF`, plus optional `C_VDD_BULK22 = 22uF` and `C_VDD_BULK47 = 47uF` footprints on `VDD_3V0`.
+- TPS7A2601 adjustable divider is preliminary pending final datasheet and tolerance review: `R_LDO_TOP = 1.43M`, `R_LDO_BOT = 1.00M`, using `VOUT = 1.24 V * (1 + R_TOP / R_BOT) = 3.013 V`. Divider current is approximately `3.013 V / 2.43M = 1.24 uA`.
