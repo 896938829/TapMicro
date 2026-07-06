@@ -78,3 +78,24 @@
 - [ ] EN and GPIO9/BOOT are test-pointed.
 - [ ] I2C pull-ups connect to VDD_3V0.
 - [ ] Debug LED can be disconnected.
+
+## Button and LED Schematic Notes
+
+- Task 5 adds six independent active-low buttons on GPIO0, GPIO1, GPIO3, GPIO4, GPIO5, and GPIO6. GPIO9 remains reserved for BOOT and is not used as a media key.
+- Button pull-ups are expected to be ESP32 internal pull-ups; no external button pull-up network is added.
+- Button ESD parts are low-leakage placeholders and may be DNP for leakage characterization until exact ESD part numbers are selected.
+- `D_CHG_LED` is a USB/PMIC PG visual indicator powered from `VBUS` through `R_CHG_LED`; actual charge status remains verified through BQ25155 I2C and interrupt/status behavior.
+
+## Button and LED Schematic Checks
+
+- [ ] PLAY_PAUSE uses GPIO0 and is active low.
+- [ ] PREV uses GPIO1 and is active low.
+- [ ] NEXT uses GPIO3 and is active low.
+- [ ] VOL_UP uses GPIO4 and is active low.
+- [ ] VOL_DOWN uses GPIO5 and is active low.
+- [ ] PAIR_WAKE uses GPIO6 and is active low.
+- [ ] Every button has a series resistor.
+- [ ] Every button has a low-leakage ESD footprint or an explicit no-populate leakage note.
+- [ ] No ADC key ladder exists.
+- [ ] No key matrix exists.
+- [ ] Charge LED does not create unwanted battery-only sleep current.
