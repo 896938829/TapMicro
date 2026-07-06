@@ -9,32 +9,51 @@ Reason:
 
 Text-level checks run instead:
 
-1. Required power net/reference scan
+1. Targeted coordinate regression check for review fixes
    Command:
-   `rg -n "BAT_RAW|BAT_PROT|SYS|LDO_IN|VDD_3V0|ESP32_VDD|I_SYS|I_ESP32" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS. All required Task 3 rails and current measurement links were found in the schematic and/or hardware docs.
+   PowerShell inline check for U4, Q1, U3 label coordinates and exact review checklist wording.
+   Result: PASS.
+   Checked:
+   - Q1 `G1` at `(120.3, 99.27)` is `BQ_DOUT`.
+   - Q1 `G2` at `(120.3, 94.19)` is `BQ_COUT`.
+   - Q1 `S1` at `(120.3, 101.81)` is `GND_BAT`.
+   - Q1 `S2` at `(120.3, 96.73)` is `GND`.
+   - U4 `NC` remains no-connect.
+   - U4 `COUT`, `DOUT`, `BAT`, `VSS`, and `V-` labels match the local `tapmicro:BQ29700DSER` symbol.
+   - U3 `OUT`, `FB`, `PG`, `EN`, `GND`, `IN`, and exposed pad labels match the local `tapmicro:TPS7A2601DRVR` symbol.
 
-2. Forbidden VBUS/GPIO and ESP32 battery-divider scan
+2. Required power net/reference scan
    Command:
-   `rg -n "VBUS.*GPIO|ADC.*BAT|BAT.*ADC" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS. No matches were printed.
+   `rg -n "BQ_COUT|BQ_DOUT|BQ_VMINUS|GND_BAT|BAT_RAW|BAT_PROT|LDO_IN|VDD_3V0|LDO_PG|LDO_EN|I_SYS|I_ESP32" circuit_test\tapmicro.kicad_sch docs\hardware`
+   Result: PASS. Required Task 3 nets and corrected gate/protector labels were found.
 
-3. KiCad S-expression parenthesis balance
+3. Broad VBUS/GPIO and battery-divider scan
+   Command:
+   `rg -n "VBUS.*GPIO|GPIO.*VBUS|ADC.*BAT|BAT.*ADC" circuit_test\tapmicro.kicad_sch docs\hardware`
+   Result: REVIEW. The scan printed only `docs\hardware\tapmicro-review.md:48:- [ ] VBUS does not feed an ESP32 GPIO.` This is the exact required checklist bullet, not a schematic connection or implementation of a VBUS GPIO path. No `ADC.*BAT` or `BAT.*ADC` matches were printed.
+
+4. Exact review checklist wording scan
+   Command:
+   `rg -n "VBUS does not feed an ESP32 GPIO|ESP32 GPIOs are not connected to VBUS" docs\hardware\tapmicro-review.md`
+   Result: PASS. The exact required line is present, and the old alternate wording is absent.
+
+5. KiCad S-expression parenthesis balance
    Command:
    `Get-Content -Raw circuit_test\tapmicro.kicad_sch` with open/close parenthesis count
    Result: PASS. `open=2735`, `close=2735`.
 
-4. Schematic UUID uniqueness
+6. Schematic UUID uniqueness
    Command:
    `rg -o "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}" circuit_test\tapmicro.kicad_sch`
    Result: PASS. `duplicate_uuids=0`.
 
-5. Stray markup / obvious placeholder scan
+7. Git whitespace check
    Command:
-   `rg -n "<label|<symbol|<text|</|T[B]D|T[O]DO|FIX[M]E|implement\s+later" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS. No matches were printed.
+   `git diff --check`
+   Result: PASS. Git reported only CRLF conversion warnings for modified text files and no whitespace errors.
 
-Known limitations:
+Known limitations and review notes:
 - This report is not a substitute for KiCad ERC. Run KiCad-native ERC before PCB release when KiCad is available.
+- Local symbol maps checked in this workspace differ from the alternate maps quoted in review feedback for BQ29700 and TPS7A2601. The schematic labels were verified against the actual local `tapmicro.kicad_sym` definitions without editing symbol libraries.
 - BQ25155 startup charge current depends on the exact device default/NVM/register behavior and must be validated against the selected cell limit before PCB release.
-- The BQ29700 / FS8205A battery protection block is drawn as a low-side protector; review the exact selected dual-FET pinout and package before PCB release.
+- The Q1 gate/source mapping is generic for the local FS8205A-compatible symbol and must be checked against the exact selected dual-FET package before PCB layout release.

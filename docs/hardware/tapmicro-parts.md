@@ -30,6 +30,7 @@ Source spec: `docs/superpowers/specs/2026-07-06-tapmicro-pcb-test-board-design.m
 - USB-C power input uses `J1`, `R_CC1 = 5.1k`, `R_CC2 = 5.1k`, `D_VBUS` TVS, and `C_IN = 10uF, 10V` on `VBUS`.
 - Battery inputs use `J2` and `BT1`; install or connect only one battery source at a time. Positives join at `BAT_RAW`.
 - Battery protection uses `U4` BQ29700DSER and `Q1` FS8205A-compatible dual NMOS in a low-side protector topology. `GND_BAT` is the raw cell negative, board `GND` is the protected return, and `R_BAT_PROT = 0R / net-tie` separates `BAT_RAW` from PMIC-side `BAT_PROT` for review and measurement.
+- Q1 gate/source mapping follows the local `FS8205A_Dual_NMOS` symbol as a generic common-drain pair: `S1 = GND_BAT`, `G1 = BQ_DOUT`, `D1/D2 = BAT_FET_DRAIN`, `S2 = GND`, and `G2 = BQ_COUT`. Confirm this mapping against the selected dual-FET package before layout release.
 - BQ29700 external parts currently shown: `R_BQ_BAT = 330R`, `C_BQ_BAT = 0.1uF`, and `R_VMINUS = 2.2k`. Confirm exact values against the selected BQ29700 and FET vendor application notes before PCB release.
 - PMIC wiring uses `U2` BQ25155YFPR with `IN = VBUS`, `BAT = BAT_PROT`, `PMID = SYS`, `VIO = VDD_3V0`, `SDA = I2C_SDA`, `SCL = I2C_SCL`, and `~{INT}` exposed as `PMIC_INT_N`.
 - PMIC control defaults shown: `~{CE}` pulled low with `R_CE_PD = 100k`, `~{MR}` and `~{LP}` pulled up to `PMIC_VDD` with 100k, and `~{PG}` / `~{INT}` pulled up to `VDD_3V0` with 100k.
