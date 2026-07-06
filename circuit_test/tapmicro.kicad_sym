@@ -461,7 +461,7 @@
     (property "Value" "FS8205A_Dual_NMOS" (at 0 7.62 0)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Footprint" "tapmicro:FS8205A_SOIC-8_3.9x4.9mm_P1.27mm" (at 0 -10.16 0)
+    (property "Footprint" "tapmicro:FS8205A_SOIC-8_3.9x4.9mm_P1.27mm_Test" (at 0 -10.16 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "" (at 0 -12.7 0)
@@ -628,6 +628,9 @@
     (property "Footprint" "tapmicro:JST_PH_1x02_P2.00mm_Test" (at 0 -7.62 0)
       (effects (font (size 1.27 1.27)) hide)
     )
+    (property "Datasheet" "" (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
     (symbol "JST_PH_2Pin_0_1"
       (rectangle (start -3.81 2.54) (end 3.81 -2.54)
         (stroke (width 0.254) (type default))
@@ -659,6 +662,9 @@
     (property "Footprint" "tapmicro:LIR2032_Holder_20mm_Test" (at 0 -7.62 0)
       (effects (font (size 1.27 1.27)) hide)
     )
+    (property "Datasheet" "" (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
     (symbol "LIR2032_Holder_0_1"
       (rectangle (start -3.81 2.54) (end 3.81 -2.54)
         (stroke (width 0.254) (type default))
@@ -688,6 +694,9 @@
       (effects (font (size 1.27 1.27)))
     )
     (property "Footprint" "tapmicro:SW_Tactile_2Pin_6x3mm_Test" (at 0 -7.62 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "" (at 0 -10.16 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "Tactile_Switch_0_1"
