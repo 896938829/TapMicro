@@ -119,6 +119,7 @@ KiCad-native ERC has not been run in this environment, so no native ERC warnings
 ## PCB Setup Checks
 
 - [ ] PCB has 4 copper layers.
+- [ ] Stackup copper plus dielectric thickness totals 1.60 mm, matching general board thickness.
 - [ ] Board outline is about 50 x 35 mm.
 - [ ] USB-C is at a board edge.
 - [ ] ESP32 antenna can face a board edge with keepout preserved.

@@ -28,6 +28,21 @@ PASS - circuit_test/tapmicro.kicad_pcb declares four copper layers:
 Standard mask, paste, silkscreen, fab/courtyard, user, and Edge.Cuts layers are
 also present in the board layer table.
 
+Stackup thickness check
+-----------------------
+
+PASS - circuit_test/tapmicro.kicad_pcb declares general board thickness 1.60 mm.
+The copper and dielectric stackup totals 1.60 mm:
+
+- Copper: 4 x 0.035 mm = 0.14 mm
+- Dielectric 1 prepreg: 0.18 mm
+- Dielectric 2 core: 1.10 mm
+- Dielectric 3 prepreg: 0.18 mm
+- Total copper + dielectric: 0.14 + 0.18 + 1.10 + 0.18 = 1.60 mm
+
+Solder mask layers are listed separately in the KiCad stackup and are not counted
+in this general board thickness check.
+
 Edge.Cuts closure / dimension check
 -----------------------------------
 
