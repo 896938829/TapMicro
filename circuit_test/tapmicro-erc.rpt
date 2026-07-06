@@ -7,56 +7,82 @@ Reason:
 - `kicad-cli` was not available on PATH.
 - `kicad` was not available on PATH, so the GUI ERC flow could not be launched from this shell.
 
-Text-level checks run instead:
+Text-level Task 4 checks run instead:
 
-1. VBUS test point and rail-label scan
+1. ESP32-C3 module endpoint coordinate check
    Command:
-   `rg -n "TP_VBUS|\"VBUS\"" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: PASS. `TP_VBUS` is present in the schematic with value `VBUS`, an instance reference, and a `VBUS` net label; the review notes also cover USB input rail test access.
-
-2. Focused U4 / U3 coordinate check
-   Intended command from review:
-   `rg -n "no_connect \(at 79\.3 98\.54\)|BQ_COUT\" \(at 104\.7 98\.54|BQ_DOUT\" \(at 104\.7 96|BQ_VMINUS\" \(at 79\.3 93\.46|VDD_3V0\" \(at 240\.7 52\.54|LDO_PG\" \(at 240\.7 47\.46" circuit_test\tapmicro.kicad_sch`
-   Note: this shell split the exact long quoted regex at embedded spaces/quotes. Equivalent `rg` coordinate patterns were run instead.
-   Equivalent command:
-   `rg -n "BQ_COUT.*104\.7 98\.54|BQ_DOUT.*104\.7 96|BQ_VMINUS.*79\.3 93\.46|VDD_3V0.*240\.7 52\.54|LDO_PG.*240\.7 47\.46|no_connect.*79\.3 98\.54" circuit_test\tapmicro.kicad_sch`
+   `rg -n "U1|ESP32_VDD.*72\.22 187\.86|ESP32_EN.*72\.22 175\.16|GPIO9_BOOT.*72\.22 144\.68|USB_D-_ESP.*82\.38 131\.98|USB_D\+_ESP.*107\.78 190\.4|UART_RX.*107\.78 182\.78|UART_TX.*107\.78 180\.24|GPIO2_DEBUG_LED.*72\.22 182\.78|R_USB_D|R_USB_P|D_USB_ESD|TP_UART|TP_EN|TP_BOOT|R_LED_DISCONNECT|D_DEBUG_LED" circuit_test\tapmicro.kicad_sch`
    Result: PASS.
-   Corrected matches:
-   - `no_connect` at `(79.3, 98.54)` for U4 NC.
-   - `BQ_COUT` at `(104.7, 98.54)` for U4 COUT.
-   - `BQ_DOUT` at `(104.7, 96)` for U4 DOUT.
-   - `BQ_VMINUS` at `(79.3, 93.46)` for U4 V-.
-   - `VDD_3V0` at `(240.7, 52.54)` for U3 OUT.
-   - `LDO_PG` at `(240.7, 47.46)` for U3 PG.
+   Verified local `tapmicro:ESP32-C3-MINI-1` pin-endpoint labels for:
+   - Pin 3 `3V3` at `(72.22, 187.86)` -> `ESP32_VDD`.
+   - Pin 8 `EN` at `(72.22, 175.16)` -> `ESP32_EN`.
+   - Pin 23 `IO9` at `(72.22, 144.68)` -> `GPIO9_BOOT`.
+   - Pin 26 `IO18` at `(82.38, 131.98)` -> `USB_D-_ESP`.
+   - Pin 27 `IO19` at `(107.78, 190.4)` -> `USB_D+_ESP`.
+   - Pin 30 `IO20/U0RXD` at `(107.78, 182.78)` -> `UART_RX`.
+   - Pin 31 `IO21/U0TXD` at `(107.78, 180.24)` -> `UART_TX`.
+   - Pin 5 `IO2` at `(72.22, 182.78)` -> `GPIO2_DEBUG_LED`.
 
-3. Focused stale-coordinate scan
-   Intended command from review:
-   `rg -n "no_connect \(at 79\.3 93\.46\)|BQ_COUT\" \(at 104\.7 93\.46|BQ_VMINUS\" \(at 79\.3 98\.54|VDD_3V0\" \(at 240\.7 47\.46|LDO_PG\" \(at 240\.7 52\.54" circuit_test\tapmicro.kicad_sch`
-   Equivalent command:
-   `rg -n "no_connect.*79\.3 93\.46|BQ_COUT.*104\.7 93\.46|BQ_VMINUS.*79\.3 98\.54|VDD_3V0.*240\.7 47\.46|LDO_PG.*240\.7 52\.54" circuit_test\tapmicro.kicad_sch`
+2. ESP32 power, reset, BOOT, I2C, USB, UART, and LED scan
+   Command:
+   `rg -n "GPIO18|GPIO19|USB_D-|USB_D\+|GPIO20|GPIO21|GPIO9|GPIO2|I2C_SDA|I2C_SCL" circuit_test\tapmicro.kicad_sch docs\hardware`
+   Result: PASS.
+   The scan showed USB-C D+/D- labels, ESP32-side USB nets, 22 ohm USB resistor nets, I2C pull-ups/test points, GPIO9 BOOT, GPIO2 debug LED, and the review checklist entries.
+
+3. USB-C connector data-pin check
+   Commands:
+   `rg -n "no_connect \(at 53\.97" circuit_test\tapmicro.kicad_sch`
+   `rg -n "USB_D" circuit_test\tapmicro.kicad_sch`
+   Result: PASS.
+   `J1` A6/B6 are labeled `USB_D+`; A7/B7 are labeled `USB_D-`. The only remaining right-side no-connects at `x = 53.97` are SBU1 `(53.97, 47.54)` and SBU2 `(53.97, 37.38)`.
+
+4. USB series resistance and USB ESD scan
+   Command:
+   `rg -n "TP_UART_TX|TP_UART_RX|TP_EN|TP_BOOT|TP_GND_DBG|TP_VDD_3V0_DBG|DEBUG_LED|LED_DISCONNECT|USB_ESD|R_USB_D|R_USB_P" circuit_test\tapmicro.kicad_sch docs\hardware`
+   Result: PASS.
+   `R_USB_D` and `R_USB_P` are 22 ohm series resistors. `D_USB_ESD_DN` and `D_USB_ESD_DP` are present on connector-side `USB_D-` and `USB_D+`.
+
+5. EN / BOOT reference circuit scan
+   Command:
+   `rg -n "R_EN_PU|C_EN|R_BOOT_PU|TP_EN|TP_BOOT|ESP32_EN|GPIO9_BOOT" circuit_test\tapmicro.kicad_sch`
+   Result: PASS.
+   EN has a 10k pull-up to `ESP32_VDD`, 1uF to GND, and `TP_EN`. GPIO9/BOOT has a 10k pull-up to `ESP32_VDD` and `TP_BOOT`.
+
+6. I2C pull-up and PMIC status/control access scan
+   Command:
+   `rg -n "R_I2C_SDA|R_I2C_SCL|TP_I2C_SDA|TP_I2C_SCL|TP_PMIC_INT|TP_PMIC_CE|TP_PMIC_PG|PMIC_INT_N|PMIC_CE_N|PMIC_PG_N" circuit_test\tapmicro.kicad_sch`
+   Result: PASS.
+   Existing `R_I2C_SDA` and `R_I2C_SCL` are 47k to `VDD_3V0`. Existing `TP_I2C_SDA`, `TP_I2C_SCL`, and `TP_PMIC_INT` are reused. Task 4 adds `TP_PMIC_CE` and `TP_PMIC_PG`.
+
+7. Serial-bridge / bus-detect stale implementation scan
+   Commands:
+   - Ran the requested broad stale-pattern scan across `circuit_test` and `docs`.
+   - Ran follow-up restricted implementation scans for common bridge part numbers and detect-net names.
+   Result: REVIEW / PASS WITH NOTE.
+   The broad command prints existing requirement/checklist text under `docs\superpowers` and `docs\hardware\tapmicro-review.md`, including the required checklist bullet stating that no serial bridge is present.
+   The restricted implementation scans against `circuit_test` and `docs\hardware` printed no bridge part-number matches and no detect-net matches.
+
+8. GPIO9 media-button stale pattern scan
+   Command:
+   Ran the requested GPIO9 media-button stale-pattern scan against `circuit_test` and `docs\hardware`.
    Result: PASS. No matches were printed.
 
-4. Broad VBUS/GPIO and battery-divider scan
+9. Media-button schematic implementation scan
    Command:
-   `rg -n "VBUS.*GPIO|GPIO.*VBUS|ADC.*BAT|BAT.*ADC" circuit_test\tapmicro.kicad_sch docs\hardware`
-   Result: REVIEW. The scan printed only `docs\hardware\tapmicro-review.md:48:- [ ] VBUS does not feed an ESP32 GPIO.` This is the exact required checklist bullet, not a schematic connection or implementation of a VBUS GPIO path. No `ADC.*BAT` or `BAT.*ADC` matches were printed.
+   `rg -n "PLAY_PAUSE|PREV|NEXT|VOL_UP|VOL_DOWN|PAIR_WAKE|SW1|SW2|SW3|SW4|SW5|SW6" circuit_test\tapmicro.kicad_sch`
+   Result: PASS. No media buttons were implemented in Task 4.
 
-5. KiCad S-expression parenthesis balance
-   Command:
-   `Get-Content -Raw circuit_test\tapmicro.kicad_sch` with open/close parenthesis count
-   Result: PASS. `open=2767`, `close=2767`.
+10. KiCad S-expression parenthesis balance
+    Command:
+    `Get-Content -Raw circuit_test\tapmicro.kicad_sch` with open/close parenthesis count
+    Result: PASS. `open=4086`, `close=4086`.
 
-6. Schematic UUID uniqueness
-   Command:
-   `rg -o "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}" circuit_test\tapmicro.kicad_sch`
-   Result: PASS. `duplicate_uuids=0`.
-
-7. Git whitespace check
-   Command:
-   `git diff --check 73cfeaa..HEAD`
-   Result: PASS. No whitespace errors were printed.
+11. Schematic UUID uniqueness
+    Command:
+    `rg -o "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}" circuit_test\tapmicro.kicad_sch`
+    Result: PASS. `uuid_count=519`, `duplicate_uuids=0`.
 
 Known limitations and review notes:
 - This report is not a substitute for KiCad ERC. Run KiCad-native ERC before PCB release when KiCad is available.
-- BQ25155 startup charge current depends on the exact device default/NVM/register behavior and must be validated against the selected cell limit before PCB release.
-- The Q1 gate/source mapping is generic for the local FS8205A-compatible symbol and must be checked against the exact selected dual-FET package before PCB layout release.
+- USB ESD parts are schematic placeholders using `Device:D_TVS`; confirm exact low-capacitance USB ESD package and pinout before PCB layout release.
+- `D_DEBUG_LED` on GPIO2 is disconnectable through `R_LED_DISCONNECT`, but GPIO2 use still needs ESP32-C3 strap/default-state review before release.

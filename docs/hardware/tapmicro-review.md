@@ -55,12 +55,26 @@
 
 ## Power Schematic Notes
 
-- The Task 3 schematic intentionally omits ESP32, native USB data, buttons, and debug LED circuitry for later tasks.
-- `J1` D+/D-/SBU pins are marked no-connect in this task until native USB data is implemented.
+- Task 4 adds the ESP32-C3-MINI-1 module, native USB data path, EN/BOOT access, UART debug test points, PMIC control/status test points, and disconnectable MCU debug LED.
+- `J1` D+/D- pins are now connected to the ESP32 native USB path through 22 ohm series resistors; SBU pins remain no-connect.
 - `U4` and `Q1` are drawn as a low-side lithium protector. `GND_BAT` is raw cell negative; board `GND` is the protected return.
 - Q1 uses the local generic common-drain dual-NMOS mapping `S1 = GND_BAT`, `G1 = BQ_DOUT`, `S2 = GND`, `G2 = BQ_COUT`, and `D1/D2 = BAT_FET_DRAIN`.
 - `R_BAT_PROT` is a 0R/net-tie positive rail link between `BAT_RAW` and `BAT_PROT` so PMIC BAT uses the protected-side net name while the protector opens the return path.
 - `TP_VBUS` provides USB input rail test access.
+- `D_DEBUG_LED` is supplied from `ESP32_VDD` through `R_DEBUG_LED` and disconnected from GPIO2 by removing `R_LED_DISCONNECT`.
+- GPIO2 debug LED use is subject to ESP32-C3 strapping/default-state review before PCB release.
 - Final PCB silkscreen should state one battery source is installed or connected at a time.
 - BQ25155 startup charge current must be validated against the exact BQ25155 default/NVM settings and the selected LIR cell data before PCB release.
 - KiCad-native ERC was not run in this environment; see `circuit_test/tapmicro-erc.rpt` for fallback text checks.
+
+## ESP32 / USB Schematic Checks
+
+- [ ] GPIO18 is USB_D-.
+- [ ] GPIO19 is USB_D+.
+- [ ] USB_D- and USB_D+ each include 22 ohm series resistance.
+- [ ] USB data ESD is present.
+- [ ] No USB-UART bridge is present.
+- [ ] GPIO20 and GPIO21 are UART test points only.
+- [ ] EN and GPIO9/BOOT are test-pointed.
+- [ ] I2C pull-ups connect to VDD_3V0.
+- [ ] Debug LED can be disconnected.
