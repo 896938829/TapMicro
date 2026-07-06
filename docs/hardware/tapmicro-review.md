@@ -65,7 +65,7 @@
 - GPIO2 debug LED use is subject to ESP32-C3 strapping/default-state review before PCB release.
 - Final PCB silkscreen should state one battery source is installed or connected at a time.
 - BQ25155 startup charge current must be validated against the exact BQ25155 default/NVM settings and the selected LIR cell data before PCB release.
-- KiCad-native ERC was not run in this environment; see `circuit_test/tapmicro-erc.rpt` for fallback text checks.
+- KiCad 10.0.4 native ERC has been run; see `circuit_test/tapmicro-erc.rpt` and the ERC section below.
 
 ## ESP32 / USB Schematic Checks
 
@@ -108,6 +108,7 @@ KiCad 10.0.4 native ERC has been run and reports 0 errors. The remaining warning
 | --- | --- | --- |
 | Standard R/C/LED/TVS/TestPoint symbols | `lib_symbol_mismatch` warnings | The schematic embeds minimal standard-symbol caches generated before KiCad 10.0.4 was installed. Source-library symbols remain available, and the warning does not change footprints or nets. |
 | Several standard and custom symbol pins | `endpoint_off_grid` warnings | Existing schematic geometry uses millimeter positions such as 26.03 mm and 72.22 mm to align labels to generated pin locations. Native netlist export verifies no dangling labels or unconnected pins remain. |
+| `LDO_PG` | `isolated_pin_label` warning | The LDO power-good label is intentionally left as a single-pin status label for possible future routing/test access and does not affect the current placement netlist. |
 
 ## BOM and Annotation Checks
 
@@ -128,4 +129,25 @@ KiCad 10.0.4 native ERC has been run and reports 0 errors. The remaining warning
 - [ ] USB_D- and USB_D+ are in USB_FS net class.
 - [ ] VBUS, BAT_RAW, BAT_PROT, SYS, LDO_IN, VDD_3V0, and ESP32_VDD are in Power net class.
 
-Note: KiCad-native DRC and Update PCB from Schematic were not run in this environment. Footprint import, ratsnest generation, USB-C edge placement, and ESP32 antenna keepout placement remain pending KiCad-native review.
+KiCad 10.0.4 native PCB DRC has been run after scripted footprint import and placement. The board contains 90 placed footprints, a 50 x 35 mm outline, four copper layers, USB-C edge placement, function labels, and four ESP32 antenna rule areas named `ESP32_ANT_KEEPOUT_*`.
+
+## Placement Checks
+
+- [x] ESP32 antenna keepout is drawn and unobstructed by placed components.
+- [x] USB ESD is near USB-C connector.
+- [x] PMIC and LDO decoupling capacitors are near their functional area for placement review.
+- [x] I_SYS and I_ESP32 links are probe-accessible.
+- [x] Six button labels are visible.
+- [x] Coin-cell holder metal does not enter the ESP32 antenna keepout.
+
+## DRC Placement Notes
+
+KiCad 10.0.4 native PCB DRC reports no `shorting_items` and no antenna keepout / `items_not_allowed` violations. Remaining DRC findings are accepted for Task 8 placement review only:
+
+| Category | Count | Placement-stage status |
+| --- | ---: | --- |
+| `unconnected_items` | 189 | Expected before routing. |
+| `clearance` | 34 | Limited to fine-pitch package land patterns: BQ25155 0.4 mm DSBGA pads and TPS7A2601 WSON exposed-pad clearance. Recheck package-specific DRC rules / pad geometry before final routing release. |
+| `courtyards_overlap` | 57 | Placement-stage courtyard congestion, dominated by the engineering-test board density and optional/battery-area footprints. Resolve or document with exact mechanical parts before fabrication. |
+| `silk_over_copper` / `silk_overlap` | 45 / 33 | Silkscreen cleanup remains for routing/fabrication output. |
+| `net_conflict` | 20 | Footprints include unused NC/reserved pads not represented on the simplified schematic symbols for J1, U1, U2, and U4. No connected-net mismatch remains. |
