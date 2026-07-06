@@ -102,10 +102,12 @@
 
 ## ERC Warnings Accepted Before Layout
 
-KiCad-native ERC has not been run in this environment, so no native ERC warnings are accepted yet. Keep this table empty until KiCad ERC output is reviewed.
+KiCad 10.0.4 native ERC has been run and reports 0 errors. The remaining warnings are accepted for layout import because the exported BOM and netlist contain all expected symbols and no `Pad??` nets.
 
 | Ref / net | Warning | Reason accepted |
 | --- | --- | --- |
+| Standard R/C/LED/TVS/TestPoint symbols | `lib_symbol_mismatch` warnings | The schematic embeds minimal standard-symbol caches generated before KiCad 10.0.4 was installed. Source-library symbols remain available, and the warning does not change footprints or nets. |
+| Several standard and custom symbol pins | `endpoint_off_grid` warnings | Existing schematic geometry uses millimeter positions such as 26.03 mm and 72.22 mm to align labels to generated pin locations. Native netlist export verifies no dangling labels or unconnected pins remain. |
 
 ## BOM and Annotation Checks
 

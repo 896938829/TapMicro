@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20260306)
+	(version 20251024)
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid 7765aed0-661c-4246-85d2-03d6b3f0497d)
@@ -23,13 +23,13 @@
 			(property "Datasheet" "" (at 0 0 0)
 				(effects (font (size 1.27 1.27)) hide)
 			)
-			(symbol "Device:R_0_1"
+			(symbol "R_0_1"
 				(rectangle (start -1.016 2.54) (end 1.016 -2.54)
 					(stroke (width 0.254) (type default))
 					(fill (type none))
 				)
 			)
-			(symbol "Device:R_1_1"
+			(symbol "R_1_1"
 				(pin passive line (at 0 3.81 270) (length 1.27)
 					(name "~" (effects (font (size 1.27 1.27))))
 					(number "1" (effects (font (size 1.27 1.27))))
@@ -58,7 +58,7 @@
 			(property "Datasheet" "" (at 0 0 0)
 				(effects (font (size 1.27 1.27)) hide)
 			)
-			(symbol "Device:C_0_1"
+			(symbol "C_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762)
@@ -76,7 +76,7 @@
 					(fill (type none))
 				)
 			)
-			(symbol "Device:C_1_1"
+			(symbol "C_1_1"
 				(pin passive line (at 0 3.81 270) (length 2.794)
 					(name "~" (effects (font (size 1.27 1.27))))
 					(number "1" (effects (font (size 1.27 1.27))))
@@ -105,7 +105,7 @@
 			(property "Datasheet" "" (at 0 0 0)
 				(effects (font (size 1.27 1.27)) hide)
 			)
-			(symbol "Device:D_TVS_0_1"
+			(symbol "D_TVS_0_1"
 				(polyline
 					(pts
 						(xy -1.778 0.762)
@@ -120,7 +120,7 @@
 					(fill (type none))
 				)
 			)
-			(symbol "Device:D_TVS_1_1"
+			(symbol "D_TVS_1_1"
 				(pin passive line (at 0 3.81 270) (length 1.778)
 					(name "K" (effects (font (size 1.27 1.27))))
 					(number "1" (effects (font (size 1.27 1.27))))
@@ -149,7 +149,7 @@
 			(property "Datasheet" "" (at 0 0 0)
 				(effects (font (size 1.27 1.27)) hide)
 			)
-			(symbol "Device:LED_0_1"
+			(symbol "LED_0_1"
 				(polyline
 					(pts
 						(xy -1.778 0.762)
@@ -180,7 +180,7 @@
 					(fill (type none))
 				)
 			)
-			(symbol "Device:LED_1_1"
+			(symbol "LED_1_1"
 				(pin passive line (at 0 3.81 270) (length 1.778)
 					(name "A" (effects (font (size 1.27 1.27))))
 					(number "2" (effects (font (size 1.27 1.27))))
@@ -209,18 +209,2885 @@
 			(property "Datasheet" "" (at 0 0 0)
 				(effects (font (size 1.27 1.27)) hide)
 			)
-			(symbol "Connector:TestPoint_0_1"
+			(symbol "TestPoint_0_1"
 				(circle (center 0 0) (radius 0.762)
 					(stroke (width 0.254) (type default))
 					(fill (type none))
 				)
 			)
-			(symbol "Connector:TestPoint_1_1"
+			(symbol "TestPoint_1_1"
 				(pin passive line (at 0 0 180) (length 2.54)
 					(name "1" (effects (font (size 1.27 1.27))))
 					(number "1" (effects (font (size 1.27 1.27))))
 				)
 			)
+		)
+		(symbol "tapmicro:BQ25155YFPR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BQ25155YFPR"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:BQ25155YFPR_20-DSBGA"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq25155.pdf"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BQ25155YFPR_0_1"
+				(rectangle
+					(start -10.16 11.43)
+					(end 10.16 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BQ25155YFPR_1_1"
+				(pin passive line
+					(at -15.24 -10.16 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "PMID"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 16.51 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "~{PG}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "PMID"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "TS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "~{MR}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "~{CE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "ADCIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "~{INT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "~{LP}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 12.7 180)
+					(length 5.08)
+					(name "LS/LDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "VIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 10.16 0)
+					(length 5.08)
+					(name "VINLS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:BQ29700DSER"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BQ29700DSER"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:BQ29700DSER_6-WSON-1.5x1.5mm"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/BQ2970"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BQ29700DSER_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BQ29700DSER_1_1"
+				(pin no_connect line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "COUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:ESP32-C3-MINI-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESP32-C3-MINI-1"
+				(at 0 29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:ESP32-C3-MINI-1_Test"
+				(at 0 -31.75 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf"
+				(at 0 -34.29 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESP32-C3-MINI-1_0_1"
+				(rectangle
+					(start -12.7 27.94)
+					(end 12.7 -27.94)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ESP32-C3-MINI-1_1_1"
+				(pin passive line
+					(at 0 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -25.4 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -22.86 0)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 -20.32 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -17.78 0)
+					(length 5.08)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -15.24 0)
+					(length 5.08)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 -12.7 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 2.54 33.02 270)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "IO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 5.08 33.02 270)
+					(length 5.08)
+					(name "IO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "IO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 15.24 0)
+					(length 5.08)
+					(name "IO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 33.02 270)
+					(length 5.08)
+					(name "IO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 17.78 0)
+					(length 5.08)
+					(name "IO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 20.32 0)
+					(length 5.08)
+					(name "IO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 10.16 33.02 270)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 33.02 270)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -7.62 33.02 270)
+					(length 5.08)
+					(name "IO18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -25.4 180)
+					(length 5.08)
+					(name "IO19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -22.86 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -20.32 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -17.78 180)
+					(length 5.08)
+					(name "IO20/U0RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "IO21/U0TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 17.78 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 20.32 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 22.86 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 25.4 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 33.02 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:FS8205A_Dual_NMOS"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FS8205A_Dual_NMOS"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:FS8205A_SOIC-8_3.9x4.9mm_P1.27mm_Test"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FS8205A_Dual_NMOS_0_1"
+				(rectangle
+					(start -7.62 6.35)
+					(end 7.62 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "FS8205A_Dual_NMOS_1_1"
+				(pin passive line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 3.81 180)
+					(length 5.08)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 1.27 180)
+					(length 5.08)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -1.27 180)
+					(length 5.08)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -3.81 180)
+					(length 5.08)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:JST_PH_2Pin"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "JST_PH_2Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:JST_PH_1x02_P2.00mm_Test"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "JST_PH_2Pin_0_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "JST_PH_2Pin_1_1"
+				(pin passive line
+					(at -8.89 -1.27 0)
+					(length 5.08)
+					(name "BAT+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 1.27 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:LIR2032_Holder"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BT"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LIR2032_Holder"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:LIR2032_Holder_20mm_Test"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LIR2032_Holder_0_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LIR2032_Holder_1_1"
+				(pin passive line
+					(at -8.89 -1.27 0)
+					(length 5.08)
+					(name "BAT+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 1.27 0)
+					(length 5.08)
+					(name "BAT-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:TPS7A2601DRVR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS7A2601DRVR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:TPS7A2601DRVR_6-WSON-2x2mm"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a26.pdf"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS7A2601DRVR_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS7A2601DRVR_1_1"
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "PG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 10.16 270)
+					(length 5.08)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:Tactile_Switch"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Tactile_Switch"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:SW_Tactile_2Pin_6x3mm_Test"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Tactile_Switch_0_1"
+				(circle
+					(center -2.54 0)
+					(radius 0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.76 0) (xy 1.78 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Tactile_Switch_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tapmicro:USB_C_Receptacle_USB2_UFP"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB_C_Receptacle_USB2_UFP"
+				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tapmicro:USB_C_Receptacle_USB2_16P_Test"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_USB2_UFP_0_1"
+				(rectangle
+					(start -8.89 15.24)
+					(end 8.89 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_USB2_UFP_1_1"
+				(pin passive line
+					(at -13.97 -12.7 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -10.16 0)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -10.16 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -7.62 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -5.08 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -2.54 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -7.62 0)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -5.08 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -2.54 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 0 0)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 0 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 2.54 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 5.08 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 7.62 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 2.54 0)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 5.08 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 10.16 0)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 12.7 0)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 10.16 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 12.7 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
 	)
 	(text "USB-C power input, battery protection, PMIC, 3.0 V LDO, current links, ESP32, native USB data, debug access, media buttons, button ESD, and USB/PMIC PG LED." (at 20 15 0)
@@ -288,48 +3155,48 @@
 	(symbol (lib_id "Device:R") (at 72 56 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000051)
-		(property "Reference" "R_CC1" (at 74.5 56 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R1" (at 74.5 56 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "5.1k" (at 72 56 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 70 56 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000052))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000053))
-		(instances (project "tapmicro" (path "/" (reference "R_CC1") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R1") (unit 1))))
 	)
 	(label "USB_CC1" (at 72 59.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000054))
 	(label "GND" (at 72 52.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000055))
 	(symbol (lib_id "Device:R") (at 82 56 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000056)
-		(property "Reference" "R_CC2" (at 84.5 56 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R2" (at 84.5 56 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "5.1k" (at 82 56 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 80 56 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000057))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000058))
-		(instances (project "tapmicro" (path "/" (reference "R_CC2") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R2") (unit 1))))
 	)
 	(label "USB_CC2" (at 82 59.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000059))
 	(label "GND" (at 82 52.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000060))
 	(symbol (lib_id "Device:D_TVS") (at 72 36 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000061)
-		(property "Reference" "D_VBUS" (at 74.5 36 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D1" (at 74.5 36 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "5V TVS" (at 72 36 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 72 32 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000062))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000063))
-		(instances (project "tapmicro" (path "/" (reference "D_VBUS") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D1") (unit 1))))
 	)
 	(label "VBUS" (at 72 39.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000064))
 	(label "GND" (at 72 32.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000065))
 	(symbol (lib_id "Device:C") (at 84 36 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000066)
-		(property "Reference" "C_IN" (at 86.5 36 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C1" (at 86.5 36 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10uF, 10V" (at 84 36 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 84 32 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000067))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000068))
-		(instances (project "tapmicro" (path "/" (reference "C_IN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C1") (unit 1))))
 	)
 	(label "VBUS" (at 84 39.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000069))
 	(label "GND" (at 84 32.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000070))
@@ -362,12 +3229,12 @@
 	(symbol (lib_id "Device:R") (at 62 92 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000090)
-		(property "Reference" "R_BAT_PROT" (at 62 94.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R3" (at 62 94.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "0R / net-tie" (at 62 92 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 62 90 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000091))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000092))
-		(instances (project "tapmicro" (path "/" (reference "R_BAT_PROT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R3") (unit 1))))
 	)
 	(label "BAT_RAW" (at 58.19 92 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000093))
 	(label "BAT_PROT" (at 65.81 92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000094))
@@ -421,36 +3288,36 @@
 	(symbol (lib_id "Device:R") (at 70 104 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000140)
-		(property "Reference" "R_BQ_BAT" (at 70 106.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R4" (at 70 106.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 70 104 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 70 102 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000141))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000142))
-		(instances (project "tapmicro" (path "/" (reference "R_BQ_BAT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R4") (unit 1))))
 	)
 	(label "BAT_RAW" (at 66.19 104 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000143))
 	(label "BQ_BAT_SENSE" (at 73.81 104 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000144))
 	(symbol (lib_id "Device:C") (at 78 111 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000145)
-		(property "Reference" "C_BQ_BAT" (at 80.5 111 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C2" (at 80.5 111 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "0.1uF" (at 78 111 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 78 107 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000146))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000147))
-		(instances (project "tapmicro" (path "/" (reference "C_BQ_BAT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C2") (unit 1))))
 	)
 	(label "BQ_BAT_SENSE" (at 78 114.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000148))
 	(label "GND_BAT" (at 78 107.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000149))
 	(symbol (lib_id "Device:R") (at 74 98 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000150)
-		(property "Reference" "R_VMINUS" (at 74 100.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R5" (at 74 100.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "2.2k" (at 74 98 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 74 96 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000151))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000152))
-		(instances (project "tapmicro" (path "/" (reference "R_VMINUS") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R5") (unit 1))))
 	)
 	(label "BQ_VMINUS" (at 70.19 98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000153))
 	(label "GND" (at 77.81 98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000154))
@@ -507,156 +3374,156 @@
 	(symbol (lib_id "Device:C") (at 112 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000241)
-		(property "Reference" "C_BAT_PMIC" (at 114.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C3" (at 114.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1uF" (at 112 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 112 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000242))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000243))
-		(instances (project "tapmicro" (path "/" (reference "C_BAT_PMIC") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C3") (unit 1))))
 	)
 	(label "BAT_PROT" (at 112 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000244))
 	(label "GND" (at 112 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000245))
 	(symbol (lib_id "Device:C") (at 160 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000246)
-		(property "Reference" "C_PMID" (at 162.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C4" (at 162.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "22uF" (at 160 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 160 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000247))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000248))
-		(instances (project "tapmicro" (path "/" (reference "C_PMID") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C4") (unit 1))))
 	)
 	(label "SYS" (at 160 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000249))
 	(label "GND" (at 160 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000250))
 	(symbol (lib_id "Device:C") (at 170 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000251)
-		(property "Reference" "C_PMIC_VDD" (at 172.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C5" (at 172.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "2.2uF" (at 170 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 170 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000252))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000253))
-		(instances (project "tapmicro" (path "/" (reference "C_PMIC_VDD") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C5") (unit 1))))
 	)
 	(label "PMIC_VDD" (at 170 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000254))
 	(label "GND" (at 170 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000255))
 	(symbol (lib_id "Device:C") (at 180 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000256)
-		(property "Reference" "C_LSLDO" (at 182.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C6" (at 182.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "2.2uF" (at 180 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 180 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000257))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000258))
-		(instances (project "tapmicro" (path "/" (reference "C_LSLDO") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C6") (unit 1))))
 	)
 	(label "PMIC_LSLDO" (at 180 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000259))
 	(label "GND" (at 180 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000260))
 	(symbol (lib_id "Device:R") (at 112 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000261)
-		(property "Reference" "RT_BAT" (at 114.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "RT1" (at 114.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10k NTC" (at 112 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 110 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000262))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000263))
-		(instances (project "tapmicro" (path "/" (reference "RT_BAT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "RT1") (unit 1))))
 	)
 	(label "PMIC_TS" (at 112 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000264))
 	(label "GND" (at 112 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000265))
 	(symbol (lib_id "Device:R") (at 122 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000266)
-		(property "Reference" "R_TS_PAR" (at 124.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R6" (at 124.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10k" (at 122 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 120 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000267))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000268))
-		(instances (project "tapmicro" (path "/" (reference "R_TS_PAR") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R6") (unit 1))))
 	)
 	(label "PMIC_TS" (at 122 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000269))
 	(label "GND" (at 122 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000270))
 	(symbol (lib_id "Device:R") (at 152 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000271)
-		(property "Reference" "R_CE_PD" (at 154.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R7" (at 154.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 152 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 150 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000272))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000273))
-		(instances (project "tapmicro" (path "/" (reference "R_CE_PD") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R7") (unit 1))))
 	)
 	(label "PMIC_CE_N" (at 152 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000274))
 	(label "GND" (at 152 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000275))
 	(symbol (lib_id "Device:R") (at 162 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000276)
-		(property "Reference" "R_MR_PU" (at 164.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R8" (at 164.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 162 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 160 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000277))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000278))
-		(instances (project "tapmicro" (path "/" (reference "R_MR_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R8") (unit 1))))
 	)
 	(label "PMIC_VDD" (at 162 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000279))
 	(label "PMIC_MR_N" (at 162 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000280))
 	(symbol (lib_id "Device:R") (at 172 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000281)
-		(property "Reference" "R_LP_PU" (at 174.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R9" (at 174.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 172 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 170 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000282))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000283))
-		(instances (project "tapmicro" (path "/" (reference "R_LP_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R9") (unit 1))))
 	)
 	(label "PMIC_VDD" (at 172 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000284))
 	(label "PMIC_LP_N" (at 172 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000285))
 	(symbol (lib_id "Device:R") (at 182 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000286)
-		(property "Reference" "R_INT_PU" (at 184.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R10" (at 184.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 182 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 180 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000287))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000288))
-		(instances (project "tapmicro" (path "/" (reference "R_INT_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R10") (unit 1))))
 	)
 	(label "VDD_3V0" (at 182 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000289))
 	(label "PMIC_INT_N" (at 182 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000290))
 	(symbol (lib_id "Device:R") (at 192 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000291)
-		(property "Reference" "R_PG_PU" (at 194.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R11" (at 194.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 192 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 190 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000292))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000293))
-		(instances (project "tapmicro" (path "/" (reference "R_PG_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R11") (unit 1))))
 	)
 	(label "VDD_3V0" (at 192 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000294))
 	(label "PMIC_PG_N" (at 192 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000295))
 	(symbol (lib_id "Device:R") (at 202 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000296)
-		(property "Reference" "R_I2C_SDA" (at 204.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R12" (at 204.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "47k" (at 202 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 200 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000297))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000298))
-		(instances (project "tapmicro" (path "/" (reference "R_I2C_SDA") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R12") (unit 1))))
 	)
 	(label "VDD_3V0" (at 202 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000299))
 	(label "I2C_SDA" (at 202 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000300))
 	(symbol (lib_id "Device:R") (at 212 72 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000301)
-		(property "Reference" "R_I2C_SCL" (at 214.5 72 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R13" (at 214.5 72 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "47k" (at 212 72 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 210 72 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000302))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000303))
-		(instances (project "tapmicro" (path "/" (reference "R_I2C_SCL") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R13") (unit 1))))
 	)
 	(label "VDD_3V0" (at 212 75.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000304))
 	(label "I2C_SCL" (at 212 68.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000305))
@@ -664,12 +3531,12 @@
 	(symbol (lib_id "Device:R") (at 188 50 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000320)
-		(property "Reference" "R_I_SYS" (at 188 52.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R14" (at 188 52.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "0R / I_SYS" (at 188 50 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 188 48 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000321))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000322))
-		(instances (project "tapmicro" (path "/" (reference "R_I_SYS") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R14") (unit 1))))
 	)
 	(label "SYS" (at 184.19 50 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000323))
 	(label "LDO_IN" (at 191.81 50 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000324))
@@ -700,96 +3567,96 @@
 	(symbol (lib_id "Device:R") (at 218 64 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000345)
-		(property "Reference" "R_LDO_EN" (at 218 66.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R15" (at 218 66.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "100k" (at 218 64 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 218 62 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000346))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000347))
-		(instances (project "tapmicro" (path "/" (reference "R_LDO_EN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R15") (unit 1))))
 	)
 	(label "LDO_IN" (at 214.19 64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000348))
 	(label "LDO_EN" (at 221.81 64 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000349))
 	(symbol (lib_id "Device:C") (at 206 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000350)
-		(property "Reference" "C_LDO_IN" (at 208.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C7" (at 208.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1uF" (at 206 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 206 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000351))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000352))
-		(instances (project "tapmicro" (path "/" (reference "C_LDO_IN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C7") (unit 1))))
 	)
 	(label "LDO_IN" (at 206 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000353))
 	(label "GND" (at 206 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000354))
 	(symbol (lib_id "Device:C") (at 248 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000355)
-		(property "Reference" "C_LDO_OUT" (at 250.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C8" (at 250.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "2.2uF" (at 248 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 248 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000356))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000357))
-		(instances (project "tapmicro" (path "/" (reference "C_LDO_OUT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C8") (unit 1))))
 	)
 	(label "VDD_3V0" (at 248 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000358))
 	(label "GND" (at 248 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000359))
 	(symbol (lib_id "Device:C") (at 258 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes)
 		(uuid 00000000-0000-4000-8000-000000000360)
-		(property "Reference" "C_VDD_BULK22" (at 260.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C9" (at 260.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "22uF optional" (at 258 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 258 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000361))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000362))
-		(instances (project "tapmicro" (path "/" (reference "C_VDD_BULK22") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C9") (unit 1))))
 	)
 	(label "VDD_3V0" (at 258 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000363))
 	(label "GND" (at 258 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000364))
 	(symbol (lib_id "Device:C") (at 268 38 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes)
 		(uuid 00000000-0000-4000-8000-000000000365)
-		(property "Reference" "C_VDD_BULK47" (at 270.5 38 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C10" (at 270.5 38 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "47uF optional" (at 268 38 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 268 34 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000366))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000367))
-		(instances (project "tapmicro" (path "/" (reference "C_VDD_BULK47") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C10") (unit 1))))
 	)
 	(label "VDD_3V0" (at 268 41.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000368))
 	(label "GND" (at 268 34.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000369))
 	(symbol (lib_id "Device:R") (at 248 58 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000370)
-		(property "Reference" "R_LDO_TOP" (at 250.5 58 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R16" (at 250.5 58 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1.43M" (at 248 58 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 246 58 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000371))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000372))
-		(instances (project "tapmicro" (path "/" (reference "R_LDO_TOP") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R16") (unit 1))))
 	)
 	(label "VDD_3V0" (at 248 61.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000373))
 	(label "LDO_FB" (at 248 54.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000374))
 	(symbol (lib_id "Device:R") (at 258 58 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000375)
-		(property "Reference" "R_LDO_BOT" (at 260.5 58 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R17" (at 260.5 58 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1.00M" (at 258 58 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 256 58 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000376))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000377))
-		(instances (project "tapmicro" (path "/" (reference "R_LDO_BOT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R17") (unit 1))))
 	)
 	(label "LDO_FB" (at 258 61.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000378))
 	(label "GND" (at 258 54.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000379))
 	(symbol (lib_id "Device:R") (at 276 50 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000380)
-		(property "Reference" "R_I_ESP32" (at 276 52.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R18" (at 276 52.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "0R / I_ESP32" (at 276 50 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 276 48 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000381))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000382))
-		(instances (project "tapmicro" (path "/" (reference "R_I_ESP32") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R18") (unit 1))))
 	)
 	(label "VDD_3V0" (at 272.19 50 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000383))
 	(label "ESP32_VDD" (at 279.81 50 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000384))
@@ -797,121 +3664,121 @@
 	(symbol (lib_id "Connector:TestPoint") (at 58 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000400)
-		(property "Reference" "TP_BAT_RAW" (at 58 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP1" (at 58 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "BAT_RAW" (at 58 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000401))
-		(instances (project "tapmicro" (path "/" (reference "TP_BAT_RAW") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP1") (unit 1))))
 	)
 	(label "BAT_RAW" (at 58 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000402))
 	(symbol (lib_id "Connector:TestPoint") (at 74 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000403)
-		(property "Reference" "TP_BAT_PROT" (at 74 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP2" (at 74 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "BAT_PROT" (at 74 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000404))
-		(instances (project "tapmicro" (path "/" (reference "TP_BAT_PROT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP2") (unit 1))))
 	)
 	(label "BAT_PROT" (at 74 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000405))
 	(symbol (lib_id "Connector:TestPoint") (at 90 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000406)
-		(property "Reference" "TP_GND_BAT" (at 90 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP3" (at 90 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "GND_BAT" (at 90 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000407))
-		(instances (project "tapmicro" (path "/" (reference "TP_GND_BAT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP3") (unit 1))))
 	)
 	(label "GND_BAT" (at 90 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000408))
 	(symbol (lib_id "Connector:TestPoint") (at 170 42 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000433)
-		(property "Reference" "TP_VBUS" (at 170 39.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP4" (at 170 39.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "VBUS" (at 170 44.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000434))
-		(instances (project "tapmicro" (path "/" (reference "TP_VBUS") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP4") (unit 1))))
 	)
 	(label "VBUS" (at 170 42 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000435))
 	(symbol (lib_id "Connector:TestPoint") (at 186 42 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000409)
-		(property "Reference" "TP_SYS" (at 186 39.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP5" (at 186 39.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "SYS" (at 186 44.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000410))
-		(instances (project "tapmicro" (path "/" (reference "TP_SYS") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP5") (unit 1))))
 	)
 	(label "SYS" (at 186 42 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000411))
 	(symbol (lib_id "Connector:TestPoint") (at 202 42 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000412)
-		(property "Reference" "TP_LDO_IN" (at 202 39.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP6" (at 202 39.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "LDO_IN" (at 202 44.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000413))
-		(instances (project "tapmicro" (path "/" (reference "TP_LDO_IN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP6") (unit 1))))
 	)
 	(label "LDO_IN" (at 202 42 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000414))
 	(symbol (lib_id "Connector:TestPoint") (at 248 68 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000415)
-		(property "Reference" "TP_VDD_3V0" (at 248 65.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP7" (at 248 65.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "VDD_3V0" (at 248 70.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000416))
-		(instances (project "tapmicro" (path "/" (reference "TP_VDD_3V0") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP7") (unit 1))))
 	)
 	(label "VDD_3V0" (at 248 68 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000417))
 	(symbol (lib_id "Connector:TestPoint") (at 292 50 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000418)
-		(property "Reference" "TP_ESP32_VDD" (at 292 47.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP8" (at 292 47.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "ESP32_VDD" (at 292 52.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000419))
-		(instances (project "tapmicro" (path "/" (reference "TP_ESP32_VDD") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP8") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 292 50 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000420))
 	(symbol (lib_id "Connector:TestPoint") (at 292 58 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000421)
-		(property "Reference" "TP_GND_ESP32" (at 292 55.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP9" (at 292 55.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "GND" (at 292 60.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000422))
-		(instances (project "tapmicro" (path "/" (reference "TP_GND_ESP32") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP9") (unit 1))))
 	)
 	(label "GND" (at 292 58 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000423))
 	(symbol (lib_id "Connector:TestPoint") (at 176 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000424)
-		(property "Reference" "TP_PMIC_INT" (at 176 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP10" (at 176 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "PMIC_INT_N" (at 176 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000425))
-		(instances (project "tapmicro" (path "/" (reference "TP_PMIC_INT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP10") (unit 1))))
 	)
 	(label "PMIC_INT_N" (at 176 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000426))
 	(symbol (lib_id "Connector:TestPoint") (at 190 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000427)
-		(property "Reference" "TP_I2C_SDA" (at 190 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP11" (at 190 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "I2C_SDA" (at 190 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000428))
-		(instances (project "tapmicro" (path "/" (reference "TP_I2C_SDA") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP11") (unit 1))))
 	)
 	(label "I2C_SDA" (at 190 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000429))
 	(symbol (lib_id "Connector:TestPoint") (at 204 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000430)
-		(property "Reference" "TP_I2C_SCL" (at 204 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP12" (at 204 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "I2C_SCL" (at 204 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000431))
-		(instances (project "tapmicro" (path "/" (reference "TP_I2C_SCL") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP12") (unit 1))))
 	)
 	(label "I2C_SCL" (at 204 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000432))
 
@@ -1033,24 +3900,24 @@
 	(symbol (lib_id "Device:C") (at 58 184 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000610)
-		(property "Reference" "C_ESP32_10U" (at 60.5 184 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C11" (at 60.5 184 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10uF" (at 58 184 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 58 180 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000611))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000612))
-		(instances (project "tapmicro" (path "/" (reference "C_ESP32_10U") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C11") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 58 187.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000613))
 	(label "GND" (at 58 180.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000614))
 	(symbol (lib_id "Device:C") (at 66 184 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000615)
-		(property "Reference" "C_ESP32_100N" (at 68.5 184 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C12" (at 68.5 184 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "0.1uF" (at 66 184 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 66 180 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000616))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000617))
-		(instances (project "tapmicro" (path "/" (reference "C_ESP32_100N") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C12") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 66 187.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000618))
 	(label "GND" (at 66 180.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000619))
@@ -1058,36 +3925,36 @@
 	(symbol (lib_id "Device:R") (at 48 178 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000620)
-		(property "Reference" "R_EN_PU" (at 50.5 178 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R19" (at 50.5 178 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10k" (at 48 178 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 46 178 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000621))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000622))
-		(instances (project "tapmicro" (path "/" (reference "R_EN_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R19") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 48 181.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000623))
 	(label "ESP32_EN" (at 48 174.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000624))
 	(symbol (lib_id "Device:C") (at 58 170 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000625)
-		(property "Reference" "C_EN" (at 60.5 170 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "C13" (at 60.5 170 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1uF" (at 58 170 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 58 166 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000626))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000627))
-		(instances (project "tapmicro" (path "/" (reference "C_EN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "C13") (unit 1))))
 	)
 	(label "ESP32_EN" (at 58 173.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000628))
 	(label "GND" (at 58 166.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000629))
 	(symbol (lib_id "Device:R") (at 48 146 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000630)
-		(property "Reference" "R_BOOT_PU" (at 50.5 146 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R20" (at 50.5 146 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "10k" (at 48 146 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 46 146 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000631))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000632))
-		(instances (project "tapmicro" (path "/" (reference "R_BOOT_PU") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R20") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 48 149.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000633))
 	(label "GPIO9_BOOT" (at 48 142.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000634))
@@ -1095,48 +3962,48 @@
 	(symbol (lib_id "Device:R") (at 132 190 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000640)
-		(property "Reference" "R_USB_D" (at 132 192.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R21" (at 132 192.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "22R" (at 132 190 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 188 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000641))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000642))
-		(instances (project "tapmicro" (path "/" (reference "R_USB_D") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R21") (unit 1))))
 	)
 	(label "USB_D-_ESP" (at 128.19 190 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000643))
 	(label "USB_D-" (at 135.81 190 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000644))
 	(symbol (lib_id "Device:R") (at 132 184 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000645)
-		(property "Reference" "R_USB_P" (at 132 186.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R22" (at 132 186.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "22R" (at 132 184 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 182 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000646))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000647))
-		(instances (project "tapmicro" (path "/" (reference "R_USB_P") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R22") (unit 1))))
 	)
 	(label "USB_D+_ESP" (at 128.19 184 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000648))
 	(label "USB_D+" (at 135.81 184 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000649))
 	(symbol (lib_id "Device:D_TVS") (at 96 24 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000650)
-		(property "Reference" "D_USB_ESD_DN" (at 98.5 24 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D2" (at 98.5 24 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-C USB ESD" (at 96 24 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 96 20 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000651))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000652))
-		(instances (project "tapmicro" (path "/" (reference "D_USB_ESD_DN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D2") (unit 1))))
 	)
 	(label "USB_D-" (at 96 27.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000653))
 	(label "GND" (at 96 20.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000654))
 	(symbol (lib_id "Device:D_TVS") (at 106 24 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000655)
-		(property "Reference" "D_USB_ESD_DP" (at 108.5 24 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D3" (at 108.5 24 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-C USB ESD" (at 106 24 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 106 20 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000656))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000657))
-		(instances (project "tapmicro" (path "/" (reference "D_USB_ESD_DP") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D3") (unit 1))))
 	)
 	(label "USB_D+" (at 106 27.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000658))
 	(label "GND" (at 106 20.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000659))
@@ -1144,117 +4011,117 @@
 	(symbol (lib_id "Connector:TestPoint") (at 48 168 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000660)
-		(property "Reference" "TP_EN" (at 48 165.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP13" (at 48 165.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "ESP32_EN" (at 48 170.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000661))
-		(instances (project "tapmicro" (path "/" (reference "TP_EN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP13") (unit 1))))
 	)
 	(label "ESP32_EN" (at 48 168 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000662))
 	(symbol (lib_id "Connector:TestPoint") (at 48 136 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000663)
-		(property "Reference" "TP_BOOT" (at 48 133.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP14" (at 48 133.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "GPIO9_BOOT" (at 48 138.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000664))
-		(instances (project "tapmicro" (path "/" (reference "TP_BOOT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP14") (unit 1))))
 	)
 	(label "GPIO9_BOOT" (at 48 136 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000665))
 	(symbol (lib_id "Connector:TestPoint") (at 160 184 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000666)
-		(property "Reference" "TP_UART_RX" (at 160 181.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP15" (at 160 181.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "UART_RX" (at 160 186.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000667))
-		(instances (project "tapmicro" (path "/" (reference "TP_UART_RX") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP15") (unit 1))))
 	)
 	(label "UART_RX" (at 160 184 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000668))
 	(symbol (lib_id "Connector:TestPoint") (at 176 184 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000669)
-		(property "Reference" "TP_UART_TX" (at 176 181.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP16" (at 176 181.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "UART_TX" (at 176 186.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000670))
-		(instances (project "tapmicro" (path "/" (reference "TP_UART_TX") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP16") (unit 1))))
 	)
 	(label "UART_TX" (at 176 184 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000671))
 	(symbol (lib_id "Connector:TestPoint") (at 160 194 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000672)
-		(property "Reference" "TP_GND_DBG" (at 160 191.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP17" (at 160 191.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "GND" (at 160 196.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000673))
-		(instances (project "tapmicro" (path "/" (reference "TP_GND_DBG") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP17") (unit 1))))
 	)
 	(label "GND" (at 160 194 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000674))
 	(symbol (lib_id "Connector:TestPoint") (at 176 194 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000675)
-		(property "Reference" "TP_VDD_3V0_DBG" (at 176 191.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP18" (at 176 191.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "VDD_3V0" (at 176 196.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000676))
-		(instances (project "tapmicro" (path "/" (reference "TP_VDD_3V0_DBG") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP18") (unit 1))))
 	)
 	(label "VDD_3V0" (at 176 194 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000677))
 	(symbol (lib_id "Connector:TestPoint") (at 218 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000678)
-		(property "Reference" "TP_PMIC_CE" (at 218 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP19" (at 218 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "PMIC_CE_N" (at 218 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000679))
-		(instances (project "tapmicro" (path "/" (reference "TP_PMIC_CE") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP19") (unit 1))))
 	)
 	(label "PMIC_CE_N" (at 218 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000680))
 	(symbol (lib_id "Connector:TestPoint") (at 232 84 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000681)
-		(property "Reference" "TP_PMIC_PG" (at 232 81.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "TP20" (at 232 81.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "PMIC_PG_N" (at 232 86.5 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000682))
-		(instances (project "tapmicro" (path "/" (reference "TP_PMIC_PG") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "TP20") (unit 1))))
 	)
 	(label "PMIC_PG_N" (at 232 84 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000683))
 
 	(symbol (lib_id "Device:R") (at 236 190 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000690)
-		(property "Reference" "R_DEBUG_LED" (at 238.5 190 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R23" (at 238.5 190 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "1k" (at 236 190 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 234 190 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000691))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000692))
-		(instances (project "tapmicro" (path "/" (reference "R_DEBUG_LED") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R23") (unit 1))))
 	)
 	(label "ESP32_VDD" (at 236 193.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000693))
 	(label "DEBUG_LED_A" (at 236 186.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000694))
 	(symbol (lib_id "Device:LED") (at 236 180 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000695)
-		(property "Reference" "D_DEBUG_LED" (at 238.5 180 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D4" (at 238.5 180 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "DEBUG_LED" (at 236 180 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 236 176 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000696))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000697))
-		(instances (project "tapmicro" (path "/" (reference "D_DEBUG_LED") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D4") (unit 1))))
 	)
 	(label "DEBUG_LED_A" (at 236 183.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000698))
 	(label "LED_DISCONNECT" (at 236 176.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000699))
 	(symbol (lib_id "Device:R") (at 236 170 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000700)
-		(property "Reference" "R_LED_DISCONNECT" (at 238.5 170 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R24" (at 238.5 170 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "0R / LED_DISCONNECT" (at 236 170 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 234 170 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000701))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000702))
-		(instances (project "tapmicro" (path "/" (reference "R_LED_DISCONNECT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R24") (unit 1))))
 	)
 	(label "LED_DISCONNECT" (at 236 173.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000703))
 	(label "GPIO2_DEBUG_LED" (at 236 166.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000704))
@@ -1266,12 +4133,12 @@
 	(symbol (lib_id "Device:R") (at 132 214 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000706)
-		(property "Reference" "R_PLAY_PAUSE" (at 132 216.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R25" (at 132 216.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 214 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 212 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000707))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000708))
-		(instances (project "tapmicro" (path "/" (reference "R_PLAY_PAUSE") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R25") (unit 1))))
 	)
 	(label "PLAY_PAUSE_GPIO" (at 128.19 214 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000709))
 	(label "PLAY_PAUSE" (at 135.81 214 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000710))
@@ -1290,24 +4157,24 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 214 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000716)
-		(property "Reference" "D_ESD_PLAY_PAUSE" (at 170.5 214 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D5" (at 170.5 214 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 214 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 210 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000717))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000718))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_PLAY_PAUSE") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D5") (unit 1))))
 	)
 	(label "PLAY_PAUSE" (at 168 217.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000719))
 	(label "GND" (at 168 210.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000720))
 	(symbol (lib_id "Device:R") (at 132 226 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000721)
-		(property "Reference" "R_PREV" (at 132 228.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R26" (at 132 228.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 226 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 224 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000722))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000723))
-		(instances (project "tapmicro" (path "/" (reference "R_PREV") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R26") (unit 1))))
 	)
 	(label "PREV_GPIO" (at 128.19 226 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000724))
 	(label "PREV" (at 135.81 226 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000725))
@@ -1326,24 +4193,24 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 226 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000731)
-		(property "Reference" "D_ESD_PREV" (at 170.5 226 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D6" (at 170.5 226 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 226 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 222 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000732))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000733))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_PREV") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D6") (unit 1))))
 	)
 	(label "PREV" (at 168 229.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000734))
 	(label "GND" (at 168 222.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000735))
 	(symbol (lib_id "Device:R") (at 132 238 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000736)
-		(property "Reference" "R_NEXT" (at 132 240.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R27" (at 132 240.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 238 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 236 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000737))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000738))
-		(instances (project "tapmicro" (path "/" (reference "R_NEXT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R27") (unit 1))))
 	)
 	(label "NEXT_GPIO" (at 128.19 238 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000739))
 	(label "NEXT" (at 135.81 238 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000740))
@@ -1362,24 +4229,24 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 238 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000746)
-		(property "Reference" "D_ESD_NEXT" (at 170.5 238 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D7" (at 170.5 238 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 238 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 234 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000747))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000748))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_NEXT") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D7") (unit 1))))
 	)
 	(label "NEXT" (at 168 241.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000749))
 	(label "GND" (at 168 234.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000750))
 	(symbol (lib_id "Device:R") (at 132 250 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000751)
-		(property "Reference" "R_VOL_UP" (at 132 252.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R28" (at 132 252.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 250 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 248 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000752))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000753))
-		(instances (project "tapmicro" (path "/" (reference "R_VOL_UP") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R28") (unit 1))))
 	)
 	(label "VOL_UP_GPIO" (at 128.19 250 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000754))
 	(label "VOL_UP" (at 135.81 250 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000755))
@@ -1398,24 +4265,24 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 250 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000761)
-		(property "Reference" "D_ESD_VOL_UP" (at 170.5 250 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D8" (at 170.5 250 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 250 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 246 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000762))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000763))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_VOL_UP") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D8") (unit 1))))
 	)
 	(label "VOL_UP" (at 168 253.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000764))
 	(label "GND" (at 168 246.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000765))
 	(symbol (lib_id "Device:R") (at 132 262 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000766)
-		(property "Reference" "R_VOL_DOWN" (at 132 264.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R29" (at 132 264.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 262 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 260 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000767))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000768))
-		(instances (project "tapmicro" (path "/" (reference "R_VOL_DOWN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R29") (unit 1))))
 	)
 	(label "VOL_DOWN_GPIO" (at 128.19 262 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000769))
 	(label "VOL_DOWN" (at 135.81 262 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000770))
@@ -1434,24 +4301,24 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 262 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000776)
-		(property "Reference" "D_ESD_VOL_DOWN" (at 170.5 262 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D9" (at 170.5 262 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 262 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 258 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000777))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000778))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_VOL_DOWN") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D9") (unit 1))))
 	)
 	(label "VOL_DOWN" (at 168 265.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000779))
 	(label "GND" (at 168 258.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000780))
 	(symbol (lib_id "Device:R") (at 132 274 90) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000781)
-		(property "Reference" "R_PAIR_WAKE" (at 132 276.5 0) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R30" (at 132 276.5 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "330R" (at 132 274 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 132 272 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000782))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000783))
-		(instances (project "tapmicro" (path "/" (reference "R_PAIR_WAKE") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R30") (unit 1))))
 	)
 	(label "PAIR_WAKE_GPIO" (at 128.19 274 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 00000000-0000-4000-8000-000000000784))
 	(label "PAIR_WAKE" (at 135.81 274 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 00000000-0000-4000-8000-000000000785))
@@ -1470,12 +4337,12 @@
 	(symbol (lib_id "Device:D_TVS") (at 168 274 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000791)
-		(property "Reference" "D_ESD_PAIR_WAKE" (at 170.5 274 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D10" (at 170.5 274 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "Low-leakage key ESD / DNP OK" (at 168 274 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Diode_SMD:D_SOD-323" (at 168 270 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000792))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000793))
-		(instances (project "tapmicro" (path "/" (reference "D_ESD_PAIR_WAKE") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D10") (unit 1))))
 	)
 	(label "PAIR_WAKE" (at 168 277.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000794))
 	(label "GND" (at 168 270.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000795))
@@ -1483,24 +4350,24 @@
 	(symbol (lib_id "Device:R") (at 250 102 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000796)
-		(property "Reference" "R_CHG_LED" (at 252.5 102 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "R31" (at 252.5 102 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "2.2k" (at 250 102 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 248 102 90) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000806))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000797))
-		(instances (project "tapmicro" (path "/" (reference "R_CHG_LED") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "R31") (unit 1))))
 	)
 	(label "VBUS" (at 250 105.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000798))
 	(label "CHG_LED_A" (at 250 98.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000799))
 	(symbol (lib_id "Device:LED") (at 250 92 0) (unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid 00000000-0000-4000-8000-000000000800)
-		(property "Reference" "D_CHG_LED" (at 252.5 92 90) (effects (font (size 1.27 1.27))))
+		(property "Reference" "D11" (at 252.5 92 90) (effects (font (size 1.27 1.27))))
 		(property "Value" "USB_PG_LED" (at 250 92 90) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 250 88 0) (effects (font (size 1.27 1.27)) hide))
 		(pin "1" (uuid 00000000-0000-4000-8000-000000000801))
 		(pin "2" (uuid 00000000-0000-4000-8000-000000000802))
-		(instances (project "tapmicro" (path "/" (reference "D_CHG_LED") (unit 1))))
+		(instances (project "tapmicro" (path "/" (reference "D11") (unit 1))))
 	)
 	(label "CHG_LED_A" (at 250 95.81 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000803))
 	(label "PMIC_PG_N" (at 250 88.19 0) (effects (font (size 1.27 1.27))) (uuid 00000000-0000-4000-8000-000000000804))

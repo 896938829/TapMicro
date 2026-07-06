@@ -1,47 +1,513 @@
-TapMicro schematic ERC fallback report
-Task: Task 6 - schematic annotation, ERC cleanup, and BOM export
-Date: 2026-07-06
+ERC report (2026-07-07T00:45:21, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
 
-KiCad-native ERC was not run in this environment.
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(25.11 mm, 89.27 mm): Symbol J2 Pin 1 [BAT+, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(25.11 mm, 103.27 mm): Symbol BT1 Pin 1 [BAT+, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(26.03 mm, 57.70 mm): Symbol J1 Pin A1 [GND, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(48.00 mm, 136.00 mm): Symbol TP14 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(48.00 mm, 136.00 mm): Symbol TP14 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(48.00 mm, 142.19 mm): Symbol R20 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(48.00 mm, 146.00 mm): Symbol R20 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(48.00 mm, 168.00 mm): Symbol TP13 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(48.00 mm, 168.00 mm): Symbol TP13 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(48.00 mm, 174.19 mm): Symbol R19 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(48.00 mm, 178.00 mm): Symbol R19 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(58.00 mm, 84.00 mm): Symbol TP1 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(58.00 mm, 84.00 mm): Symbol TP1 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(58.00 mm, 166.19 mm): Symbol C13 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(58.00 mm, 170.00 mm): Symbol C13 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(58.00 mm, 180.19 mm): Symbol C11 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(58.00 mm, 184.00 mm): Symbol C11 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(58.19 mm, 92.00 mm): Symbol R3 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(62.00 mm, 92.00 mm): Symbol R3 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(66.00 mm, 180.19 mm): Symbol C12 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(66.00 mm, 184.00 mm): Symbol C12 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(66.19 mm, 104.00 mm): Symbol R4 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(70.00 mm, 104.00 mm): Symbol R4 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(70.19 mm, 98.00 mm): Symbol R5 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.00 mm, 32.19 mm): Symbol D1 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(72.00 mm, 36.00 mm): Symbol D1 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(72.00 mm, 52.19 mm): Symbol R1 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(72.00 mm, 56.00 mm): Symbol R1 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(74.00 mm, 84.00 mm): Symbol TP2 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(74.00 mm, 84.00 mm): Symbol TP2 [TestPoint]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(74.00 mm, 98.00 mm): Symbol R5 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(78.00 mm, 107.19 mm): Symbol C2 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(78.00 mm, 111.00 mm): Symbol C2 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(82.00 mm, 52.19 mm): Symbol R2 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(82.00 mm, 56.00 mm): Symbol R2 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(84.00 mm, 32.19 mm): Symbol C1 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(84.00 mm, 36.00 mm): Symbol C1 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(90.00 mm, 84.00 mm): Symbol TP3 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(90.00 mm, 84.00 mm): Symbol TP3 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(90.00 mm, 131.98 mm): Symbol U1 Pin 1 [GND, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(96.00 mm, 20.19 mm): Symbol D2 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(96.00 mm, 24.00 mm): Symbol D2 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(104.70 mm, 98.54 mm): Symbol U4 Pin 2 [COUT, Output, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(106.00 mm, 20.19 mm): Symbol D3 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(106.00 mm, 24.00 mm): Symbol D3 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(112.00 mm, 34.19 mm): Symbol C3 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(112.00 mm, 38.00 mm): Symbol C3 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(112.00 mm, 68.19 mm): Symbol RT1 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(112.00 mm, 72.00 mm): Symbol RT1 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.76 mm, 65.16 mm): Symbol U2 Pin A1 [IN, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(120.30 mm, 101.81 mm): Symbol Q1 Pin 1 [S1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(122.00 mm, 68.19 mm): Symbol R6 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(122.00 mm, 72.00 mm): Symbol R6 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 184.00 mm): Symbol R22 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 190.00 mm): Symbol R21 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 214.00 mm): Symbol R25 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 226.00 mm): Symbol R26 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 238.00 mm): Symbol R27 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 250.00 mm): Symbol R28 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 262.00 mm): Symbol R29 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(128.19 mm, 274.00 mm): Symbol R30 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 184.00 mm): Symbol R22 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 190.00 mm): Symbol R21 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 214.00 mm): Symbol R25 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 226.00 mm): Symbol R26 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 238.00 mm): Symbol R27 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 250.00 mm): Symbol R28 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 262.00 mm): Symbol R29 [R]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(132.00 mm, 274.00 mm): Symbol R30 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 214.00 mm): Symbol SW1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 226.00 mm): Symbol SW2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 238.00 mm): Symbol SW3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 250.00 mm): Symbol SW4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 262.00 mm): Symbol SW5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 274.00 mm): Symbol SW6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.00 mm, 68.19 mm): Symbol R7 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(152.00 mm, 72.00 mm): Symbol R7 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.00 mm, 34.19 mm): Symbol C4 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(160.00 mm, 38.00 mm): Symbol C4 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.00 mm, 184.00 mm): Symbol TP15 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(160.00 mm, 184.00 mm): Symbol TP15 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.00 mm, 194.00 mm): Symbol TP17 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(160.00 mm, 194.00 mm): Symbol TP17 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.00 mm, 68.19 mm): Symbol R8 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(162.00 mm, 72.00 mm): Symbol R8 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 210.19 mm): Symbol D5 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 214.00 mm): Symbol D5 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 222.19 mm): Symbol D6 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 226.00 mm): Symbol D6 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 234.19 mm): Symbol D7 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 238.00 mm): Symbol D7 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 246.19 mm): Symbol D8 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 250.00 mm): Symbol D8 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 258.19 mm): Symbol D9 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 262.00 mm): Symbol D9 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.00 mm, 270.19 mm): Symbol D10 Pin 1 [K, Passive, Line]
+[lib_symbol_mismatch]: 符号 'D_TVS' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(168.00 mm, 274.00 mm): Symbol D10 [D_TVS]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.00 mm, 34.19 mm): Symbol C5 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(170.00 mm, 38.00 mm): Symbol C5 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.00 mm, 42.00 mm): Symbol TP4 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(170.00 mm, 42.00 mm): Symbol TP4 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(172.00 mm, 68.19 mm): Symbol R9 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(172.00 mm, 72.00 mm): Symbol R9 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(176.00 mm, 84.00 mm): Symbol TP10 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(176.00 mm, 84.00 mm): Symbol TP10 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(176.00 mm, 184.00 mm): Symbol TP16 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(176.00 mm, 184.00 mm): Symbol TP16 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(176.00 mm, 194.00 mm): Symbol TP18 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(176.00 mm, 194.00 mm): Symbol TP18 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(180.00 mm, 34.19 mm): Symbol C6 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(180.00 mm, 38.00 mm): Symbol C6 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(182.00 mm, 68.19 mm): Symbol R10 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(182.00 mm, 72.00 mm): Symbol R10 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(184.19 mm, 50.00 mm): Symbol R14 Pin 1 [~, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.00 mm, 42.00 mm): Symbol TP5 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(186.00 mm, 42.00 mm): Symbol TP5 [TestPoint]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(188.00 mm, 50.00 mm): Symbol R14 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.00 mm, 84.00 mm): Symbol TP11 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(190.00 mm, 84.00 mm): Symbol TP11 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(192.00 mm, 68.19 mm): Symbol R11 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(192.00 mm, 72.00 mm): Symbol R11 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.00 mm, 42.00 mm): Symbol TP6 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(202.00 mm, 42.00 mm): Symbol TP6 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.00 mm, 68.19 mm): Symbol R12 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(202.00 mm, 72.00 mm): Symbol R12 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(204.00 mm, 84.00 mm): Symbol TP12 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(204.00 mm, 84.00 mm): Symbol TP12 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(206.00 mm, 34.19 mm): Symbol C7 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(206.00 mm, 38.00 mm): Symbol C7 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(212.00 mm, 68.19 mm): Symbol R13 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(212.00 mm, 72.00 mm): Symbol R13 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(214.19 mm, 64.00 mm): Symbol R15 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(218.00 mm, 64.00 mm): Symbol R15 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(218.00 mm, 84.00 mm): Symbol TP19 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(218.00 mm, 84.00 mm): Symbol TP19 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(232.00 mm, 84.00 mm): Symbol TP20 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(232.00 mm, 84.00 mm): Symbol TP20 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(236.00 mm, 166.19 mm): Symbol R24 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(236.00 mm, 170.00 mm): Symbol R24 [R]
+[lib_symbol_mismatch]: 符号 'LED' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(236.00 mm, 180.00 mm): Symbol D4 [LED]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(236.00 mm, 183.81 mm): Symbol D4 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(236.00 mm, 186.19 mm): Symbol R23 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(236.00 mm, 190.00 mm): Symbol R23 [R]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(240.70 mm, 47.46 mm): Label 'LDO_PG'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(240.70 mm, 52.54 mm): Symbol U3 Pin 1 [OUT, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(248.00 mm, 34.19 mm): Symbol C8 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(248.00 mm, 38.00 mm): Symbol C8 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(248.00 mm, 54.19 mm): Symbol R16 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(248.00 mm, 58.00 mm): Symbol R16 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(248.00 mm, 68.00 mm): Symbol TP7 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(248.00 mm, 68.00 mm): Symbol TP7 [TestPoint]
+[lib_symbol_mismatch]: 符号 'LED' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(250.00 mm, 92.00 mm): Symbol D11 [LED]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(250.00 mm, 95.81 mm): Symbol D11 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(250.00 mm, 98.19 mm): Symbol R31 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(250.00 mm, 102.00 mm): Symbol R31 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 34.19 mm): Symbol C9 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(258.00 mm, 38.00 mm): Symbol C9 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 54.19 mm): Symbol R17 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(258.00 mm, 58.00 mm): Symbol R17 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(268.00 mm, 34.19 mm): Symbol C10 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'C' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(268.00 mm, 38.00 mm): Symbol C10 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(272.19 mm, 50.00 mm): Symbol R18 Pin 1 [~, Passive, Line]
+[lib_symbol_mismatch]: 符号 'R' 与来源库 'Device' 中的符号存在差异
+    ; warning
+    @(276.00 mm, 50.00 mm): Symbol R18 [R]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(292.00 mm, 50.00 mm): Symbol TP8 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(292.00 mm, 50.00 mm): Symbol TP8 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(292.00 mm, 58.00 mm): Symbol TP9 Pin 1 [1, Passive, Line]
+[lib_symbol_mismatch]: 符号 'TestPoint' 与来源库 'Connector' 中的符号存在差异
+    ; warning
+    @(292.00 mm, 58.00 mm): Symbol TP9 [TestPoint]
 
-Reason:
-- kicad-cli on PATH: not found.
-- kicad GUI on PATH: not found.
-- The Task 6 checks below are text-level fallback checks and do not replace KiCad ERC.
+ ** ERC messages: 167  Errors 0  Warnings 167
 
-Text-level Task 6 checks run instead:
-
-1. S-expression structure
-   Result: PASS. open=5141, close=5141.
-
-2. UUID uniqueness
-   Result: PASS. uuid_count=620, duplicate_uuids=0.
-
-3. Annotation and placed-symbol properties
-   Result: PASS. placed_symbols=90, duplicate_references=0, missing_reference_value_or_instances=0.
-   All placed symbols have stable Reference, Value, and instances entries.
-
-4. Footprint coverage for in-BOM/on-board symbols
-   Result: PASS. checked_symbols=90, missing_footprints=0.
-   Test-point symbols checked: 20; all carry explicit footprints.
-
-5. Label and no-connect structure presence
-   Result: PASS. labels=242, no_connects=20.
-
-6. BOM export
-   Result: PASS. Source=circuit_test/tapmicro.kicad_sch, output=circuit_test/tapmicro-bom.csv, grouped_rows=61, design_refs=90.
-   DNP design refs included with DNP=Yes: C_VDD_BULK22, C_VDD_BULK47.
-
-7. Critical Task 1-5 schematic scan
-   Result: PASS. Missing required terms=0.
-   Confirmed libraries, PMIC/LDO/protector/MCU/USB/battery symbols, current links, USB data nets, I2C nets, button nets, and GPIO9_BOOT are present.
-
-8. Stale or forbidden implementation scan
-   Result: PASS.
-   No USB-UART bridge, VBUS detect GPIO/divider net, ESP32 ADC battery divider net, key ladder, key matrix, or GPIO9 media-key implementation was found in the schematic.
-
-Known limitations and review notes:
-- This report is not a substitute for KiCad ERC. Run KiCad-native ERC before PCB release when KiCad is available.
-- The BOM was exported with a text parser from placed symbols because KiCad BOM export was unavailable.
-- Mechanical connector, holder, switch, and selected ESD vendor drawings remain pending before production layout release.
-- DNP parts are listed in the BOM with DNP=Yes for low-power characterization control.
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
