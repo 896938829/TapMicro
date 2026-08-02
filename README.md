@@ -6,3 +6,15 @@ TapMicro 是一个极致精简的开源硬件项目。它的唯一使命就是�
 - 开发约定，不更改用户创建的当前开发分支，不创建工作分支
 
 # 当前测试板
+./circuit_c3_test
+当前测试板是以ESP32C3FH4为基础，连接LIS2DW12TR震动感知芯片、一个按键、一个LED组成
+GPIO3   上拉接按键，低电平为触发
+GPIO10  接LED正极，高电平点亮
+
+LIS2DW12TR：
+- SCL   ->  GPIO7
+- SDA   ->  GPIO6
+- CS    ->  上拉
+- SDO   ->  下拉
+- INT1  ->  GPIO4
+- INT2  ->  GPIO5
